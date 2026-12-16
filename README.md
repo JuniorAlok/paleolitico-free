@@ -1,4 +1,4 @@
-# Paleolítico — v1.2 (grátis)
+# Paleolítico — v1.3 (grátis)
 
 Sistema pessoal de alimentação paleolítica, jejum, hidratação, treino,
 rituais e evolução corporal dentro do seu Muse. Você manda a foto da
@@ -17,15 +17,20 @@ vazio: nenhum dado de outra pessoa é copiado.
 4. Responda o quiz de inicialização (tudo pulável) e faça o primeiro
    registro mandando a foto da próxima refeição no chat.
 
-Já instalou uma versão anterior? Use o prompt de atualização do
-`PROMPT-INSTALACAO.md`: ele preserva todos os seus dados.
+Já instalou a v1.0, a v1.1 ou a v1.2? Use o prompt de atualização
+para a v1.3 do `PROMPT-INSTALACAO.md`: ele preserva todos os seus
+dados, conta os registros antes/depois e pede prints de conferência.
 
 ## O que você recebe
 
 - Painel "Hoje" minimalista com anéis do dia e Paleo Score flutuante.
 - Jejum ao vivo com as etapas no organismo e histórico automático:
   última refeição inicia, primeira refeição encerra, sem cronômetro manual.
-- Refeições por foto com galeria por dia, água, treinos e rituais.
+- Refeições por foto com galeria por dia, água e rituais.
+- **Treinos visível:** card em Hoje, primeira entrada do menu Mais,
+  tela própria com histórico por data, exercícios, séries, carga,
+  repetições, intensidade e cansaço pós-treino — inclusive com
+  registro guiado pelo chat durante a sessão.
 - Evolução gamificada: patentes, XP e conquistas com a explicação
   biológica de cada uma.
 - Quiz de inicialização em 10 etapas puláveis que monta seu perfil e
@@ -38,6 +43,7 @@ Já instalou uma versão anterior? Use o prompt de atualização do
 - `PROMPT-INSTALACAO.md` — prompt copiável (link público ou arquivo).
 - `design/DESIGN.md` — tokens fechados e padrão visual aprovado.
 - `design/ASSINATURA.md` — assinatura discreta do criador.
+- `CHANGELOG.md` — o que mudou em cada versão.
 - `TERMOS-DE-USO.md` — uso pessoal gratuito; leia antes de instalar.
 
 ## Paleolítico Plus

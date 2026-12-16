@@ -1,6 +1,7 @@
 # Paleolítico — Design System (tokens fechados)
 
-*Extraído do Instalador v1.1 (12/12/2026). Não interpretar: aplicar literalmente.
+*Tokens do Instalador v1.3 (16/12/2026), sobre a base aprovada em
+12/12/2026. Não interpretar: aplicar literalmente.
 Este arquivo viaja no repositório porque as skills de design do Muse do Junior
 não existem no Muse do cliente.*
 
@@ -40,15 +41,37 @@ não existem no Muse do cliente.*
 - Pedra escura `#17130F` nos dois temas; brasa só pontual.
 - Contador tabular grande; etapas em trilha fina; estado vazio curto.
 
-## Tab bar
-- Hoje, Jejum, Evolução, Galeria, Mais. Vidro fosco com blur, borda superior
-  fina, área segura inferior respeitada. Sem rolagem horizontal em nenhuma tela.
+## Tab bar e menu Mais (ordem por frequência)
+- Tab bar: Hoje, Jejum, Evolução, Galeria, Mais. Vidro fosco com blur, borda
+  superior fina, área segura inferior respeitada. Sem rolagem horizontal.
+- Menu **Mais**, nesta ordem exata: **Treinos** (primeira entrada), Rituais,
+  Biblioteca, Alimentos (TACO), Compras, Planos, Perfil, Paleolítico Plus.
+- Card de Treinos também na tela Hoje, tocável, levando à tela Treinos.
+- Versão instalada visível em Mais e em Perfil (ex.: "v1.3 (grátis)").
 
 ## Estados vazios
 - Honestos e curtos; nunca números inventados nem texto longo para ocupar espaço.
 
+## Microinterações prioritárias (v1.3)
+- **Pulsar ao confirmar:** salvar/confirmar pulsa o botão ou elemento
+  (scale 1 → 1.06 → 1 em ~250 ms), além do texto de confirmação.
+- **Modal com foco:** abrir modal/janela escurece e/ou desfoca o fundo;
+  um foco por vez.
+- **Alvo e polegar:** alvo de toque mínimo de 44 px; ação principal grande
+  e perto do ponto de uso (polegar no mobile).
+- **Resposta <400 ms:** toda interação responde visualmente em menos de
+  400 ms (feedback ideal <100 ms); operação demorada mostra carregamento
+  dentro desse limite.
+- **Uso frequente sem animação:** o que é rotina abre na hora; animação é
+  para descoberta e confirmação, não para uso diário.
+- **Menos opções por tela:** agrupar o resto no menu Mais; detalhe atrás de
+  "ver mais"/toque.
+- **Acessibilidade:** respeitar `prefers-reduced-motion` desligando
+  animações decorativas, sem depender só da animação para comunicar estado.
+
 ## Checklist visual de aceitação (obrigatório antes de entregar)
-- [ ] Captura mobile da tela Hoje conferida contra estes tokens.
+- [ ] Capturas mobile de Hoje, Treinos, Jejum e Mais conferidas contra
+      estes tokens (menu Mais na ordem por frequência, Treinos primeiro).
 - [ ] Nenhum emoji como ícone; tab bar só lucide.
 - [ ] Anéis finos nas 4 cores fixas; zero sem bolinha; score sem sobreposição.
 - [ ] Data em caixa normal pt-BR; números tabulares.
@@ -76,4 +99,4 @@ não existem no Muse do cliente.*
 - Histórico diário: linhas minimalistas tocáveis que abrem o detalhe.
 - **Nada sai dos limites**: sem campo/texto sobreposto em 360–430 px nem
   desktop; formulário em grade limpa com rótulos curtos.
-- Este padrão vale para painel, página de convite e clones (instalador v1.2).
+- Este padrão vale para painel, página de convite e clones (instalador v1.3).

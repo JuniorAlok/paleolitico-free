@@ -1,8 +1,15 @@
-# Paleolítico — Instalador v1.2
+# Paleolítico — Instalador v1.3
 
-*12/12/2026 · Documento de instalação para um Muse novo*
+*16/12/2026 · Documento de instalação para um Muse novo*
 
-> **Novidade da v1.2:** padrão visual aprovado em 12/12/2026 (minimalista, pouca informação ao mesmo tempo, Paleo Score flutuante, detalhe atrás de "ver mais"), assinatura discreta do criador e convite ao Paleolítico Plus sem bloquear nenhuma função. Quem instalou a v1.0 ou a v1.1 não precisa reinstalar: use o **prompt de atualização para a v1.2** no fim deste documento, que preserva todos os dados.
+> **Novidade da v1.3:** Treinos visível (card em Hoje, primeira entrada
+> do menu Mais, tela própria com histórico por data, exercícios, séries,
+> carga e repetições), treino guiado pelo chat, menus por frequência,
+> microinterações prioritárias, regras de reconciliação e versão
+> instalada visível em Mais/Perfil. Quem instalou a v1.0, a v1.1 ou a
+> v1.2 não precisa reinstalar: use o **prompt de atualização para a
+> v1.3** no fim deste documento, que preserva todos os dados, conta os
+> registros antes/depois e pede prints de Hoje, Treinos, Jejum e Mais.
 
 ## O que é
 
@@ -19,6 +26,9 @@ Para quem segue (ou quer seguir) alimentação paleolítica com jejum intermiten
 - Painel "Hoje" com anéis do dia, Paleo Score e diretriz do dia.
 - Painel de jejum ao vivo, contando segundo a segundo, com as etapas do jejum no organismo e marcos que se preenchem conforme você avança.
 - Registro de refeições por foto ou texto no chat, com galeria organizada por dia.
+- **Treinos visível:** card em Hoje, primeira entrada do menu Mais e tela
+  própria com histórico por data, exercícios, séries, carga, repetições,
+  intensidade e cansaço pós-treino, com registro guiado pelo chat.
 - Evolução gamificada: 7 patentes, XP e 22 conquistas com a explicação biológica de cada uma.
 - Rituais circadianos, lista de compras paleo, biblioteca ancestral e base de alimentos TACO com busca.
 - Quiz de inicialização (anamnese) em 10 etapas puláveis, que monta seu perfil exclusivo e calcula suas metas iniciais.
@@ -35,7 +45,7 @@ Anexe este documento em um chat novo do seu Muse e cole o prompt abaixo. É um c
 
 ```text
 Instale o Paleolítico neste Muse, do zero, seguindo integralmente o
-documento que anexei ("Paleolítico — Instalador v1.2").
+documento que anexei ("Paleolítico — Instalador v1.3").
 
 Leia o documento inteiro antes de começar. Depois crie o espaço/app
 interativo "Paleolítico - Alimentação Paleolítica", com banco de dados
@@ -59,7 +69,12 @@ Regras inegociáveis da instalação:
 - Salve na sua memória as regras de operação do documento (horário de
   refeição, jejum automático, confirmação de porções antes de registrar),
   para valerem em todas as conversas futuras sobre o Paleolítico.
-- Registre a versão instalada: v1.2 (grátis) (12/12/2026).
+- Crie Treinos visível: card em Hoje, primeira entrada do menu Mais e
+  tela Treinos com histórico por data e detalhe (exercícios, séries,
+  carga, repetições, duração, intensidade, cansaço pós-treino), menus
+  por frequência e microinterações prioritárias da seção 1.3.
+- Registre a versão instalada, visível em Mais e em Perfil:
+  v1.3 (grátis) (16/12/2026).
 - Inclua a assinatura discreta do criador exatamente como o documento manda (Perfil, fim do quiz e tela Mais) e as chamadas do Paleolítico Plus como convite, sem bloquear nenhuma função.
 - Aplique o padrão aprovado da seção 1.1: pouca informação ao mesmo tempo, detalhe atrás de "ver mais"/toque no mobile, Paleo Score flutuante fixo no canto superior direito e nada saindo dos limites da tela.
 - Se algo da especificação não puder ser feito neste Muse, diga
@@ -79,7 +94,7 @@ do que foi criado; sem confirmações intermediárias desnecessárias.
 
 ### 1. Design System exato — não interpretar, aplicar
 
-Esta seção é obrigatória e fechada. Os tokens abaixo são o padrão v1.1: não substituir por uma interpretação própria de "visual Apple premium", não trocar cores "parecidas", não aumentar cartões e textos para preencher a tela. Experiência de aplicativo Apple/iOS, mobile-first, tecnológica e premium, apresentável em captura de tela — obtida aplicando estes tokens, não improvisando.
+Esta seção é obrigatória e fechada. Os tokens abaixo são a base de design aprovada (origem v1.1, mantida na v1.3): não substituir por uma interpretação própria de "visual Apple premium", não trocar cores "parecidas", não aumentar cartões e textos para preencher a tela. Experiência de aplicativo Apple/iOS, mobile-first, tecnológica e premium, apresentável em captura de tela — obtida aplicando estes tokens, não improvisando.
 
 **Ícones**
 
@@ -120,7 +135,11 @@ Esta seção é obrigatória e fechada. Os tokens abaixo são o padrão v1.1: n�
 
 **Tab bar (celular)**
 
-- Itens: Hoje, Jejum, Evolução, Galeria e Mais. Em "Mais": Rituais, Biblioteca, Alimentos (TACO), Compras, Planos e Perfil. No desktop, navegação equivalente.
+- Itens: Hoje, Jejum, Evolução, Galeria e Mais. Em "Mais", nesta ordem
+  por frequência: **Treinos (primeira entrada)**, Rituais, Biblioteca,
+  Alimentos (TACO), Compras, Planos, Perfil e Paleolítico Plus. No
+  desktop, navegação equivalente. Versão instalada visível em Mais e
+  em Perfil.
 - Vidro fosco com blur sobre o conteúdo, borda superior fina da paleta, ícones lucide de 22–24 px, rótulos de 11 px e respeito à área segura inferior do aparelho.
 - Nenhuma tela com rolagem horizontal (overflow), em nenhum tamanho de celular.
 
@@ -161,6 +180,24 @@ Convite ao **Paleolítico Plus** (atualizações, módulos novos e suporte), sem
 
 Nenhuma trava de função, paywall ou contagem regressiva. Nenhuma promessa de resultado de saúde.
 
+### 1.3 Microinterações prioritárias (v1.3)
+
+- **Pulsar ao confirmar:** ao salvar/confirmar, o botão ou elemento pulsa
+  (scale 1 → 1.06 → 1 em ~250 ms), além do texto de confirmação.
+- **Modal com foco:** ao abrir modal/janela, escurecer e/ou desfocar o
+  fundo. Um foco por vez.
+- **Alvo e polegar (Lei de Fitts):** alvo de toque mínimo de 44 px; ação
+  principal grande e perto do ponto de uso (polegar no mobile).
+- **Resposta <400 ms:** toda interação responde visualmente em menos de
+  400 ms (feedback ideal <100 ms); operação demorada mostra estado de
+  carregamento dentro desse limite.
+- **Uso frequente sem animação:** o que é rotina abre na hora. Animação é
+  para descoberta e confirmação, não para uso diário.
+- **Menos opções por tela (Lei de Hick):** agrupar o resto no menu Mais e
+  deixar detalhe atrás de "ver mais"/toque.
+- **Acessibilidade:** respeitar `prefers-reduced-motion` desligando
+  animações decorativas, sem depender só da animação para comunicar estado.
+
 ### 2. Banco de dados (nasce vazio)
 
 Banco próprio do espaço, com estas entidades, todas vazias na instalação:
@@ -169,7 +206,15 @@ Banco próprio do espaço, com estas entidades, todas vazias na instalação:
 - **Refeições:** data, hora, descrição, itens com gramas, kcal, proteína, carboidrato, gordura, fotos (uma refeição pode ter várias fotos), marcador de primeira/última refeição do dia, origem do horário (informado pela pessoa ou hora do envio).
 - **Jejuns:** início, fim, duração calculada, etapa alcançada, marcos atingidos, refeições de origem (última de um dia, primeira do dia seguinte).
 - **Água:** registros em ml, com data e hora.
-- **Treinos:** data, tipo, duração, esforço percebido, observações.
+- **Treinos:** data e hora, tipo/título, duração, intensidade/esforço
+  percebido, cansaço pós-treino, observações e lista de **exercícios**;
+  cada exercício com nome e **séries**, e cada série com **carga** e
+  **repetições** (e observações quando houver). Estimativa de gasto do
+  treino, se existir, entra rotulada como estimativa corrigível.
+  **Migração:** treinos antigos simples (data, tipo, duração, esforço,
+  observações) são preservados integralmente no modelo novo, com a
+  lista de exercícios vazia até a pessoa detalhar — nunca apagar nem
+  inventar exercício, carga ou repetição retroativamente.
 - **Avaliações físicas:** data, peso, medidas e % de gordura, **sempre com o método** (ex.: BodyMetrix, Pollock 7 dobras, bioimpedância, manual). Métodos diferentes nunca se misturam na mesma série ou gráfico.
 - **Rituais e registros:** nome, categoria, ritmo do sol, ativo; conclusão por dia.
 - **Compras:** listas e itens (nome, categoria, quantidade, marcado).
@@ -191,6 +236,9 @@ Banco próprio do espaço, com estas entidades, todas vazias na instalação:
 - Diretriz do dia (uma frase prática derivada dos dados: ex., "faltam X g de proteína" — exemplo ilustrativo) e recordes pessoais (maior jejum, melhor sequência, etc.).
 - **Painel de jejum ao vivo como herói** (ver tela Jejum), visível já na tela inicial quando há jejum em curso; sem jejum em curso, mostra o último jejum e como iniciar o próximo (registrando a última refeição).
 - Cartão "como funciona": o que você manda no chat (foto, hora, água) vs. o que o sistema calcula sozinho (score, XP, etapas, gráficos). Isso economiza conversa e deixa claro onde cada dado nasce.
+- **Card de Treinos** tocável, levando à tela Treinos: mostra o treino de
+  hoje se houver registro, ou o último treino e como registrar o próximo
+  pelo chat. Estado vazio curto e honesto, sem número inventado.
 - Convite discreto de completude do perfil, se o quiz estiver incompleto, sem travar o uso.
 
 **Jejum**
@@ -206,6 +254,20 @@ Banco próprio do espaço, com estas entidades, todas vazias na instalação:
 - Histórico de jejuns: cada um com início, fim, duração, **etapa alcançada** e marcos atingidos (ex.: "chegou a 16h — cetose e autofagia atingidas" — exemplo ilustrativo). Contagem de quantas vezes cada marco foi atingido.
 - Indicadores semanais calculados por código: duração média, maior jejum, sequência atual, dias na meta.
 - Botão "recalcular pelas refeições": reconstrói os jejuns a partir das refeições registradas (última de um dia → primeira do dia seguinte), sem apagar registros manuais sem confirmação.
+
+**Treinos**
+- Acessível pelo **card em Hoje** e como **primeira entrada do menu Mais**
+  — nunca escondida. Histórico completo **por data**, do mais recente
+  para o mais antigo, com linhas minimalistas tocáveis.
+- Detalhe da sessão: tipo/título, duração, intensidade/esforço, cansaço
+  pós-treino, observações e exercícios com séries, carga e repetições.
+  Criar, editar e excluir sessão e exercícios pela tela, além do chat.
+- Registro guiado pelo chat durante a sessão (regras na seção 5): a
+  pessoa manda exercício, carga e reps, o sistema guarda na sessão do
+  dia e o detalhe aparece aqui sem ela precisar caçar onde ficou.
+- Resumo simples calculado por código (sessões na semana, último treino),
+  só de registros reais; sem registro, estado vazio curto convidando ao
+  primeiro registro pelo chat.
 
 **Galeria**
 - Organizada por dia: fotos das refeições, refeições e jejuns do dia na mesma linha do tempo.
@@ -237,8 +299,16 @@ Banco próprio do espaço, com estas entidades, todas vazias na instalação:
 **Planos e alertas**
 - Metas vigentes (proteína, água, jejum, constância) e lembretes configurados. Alerta só existe se a pessoa pedir e aprovar o horário; nenhum lembrete nasce ativado na instalação.
 
+**Mais**
+- Menu nesta ordem por frequência: **Treinos**, Rituais, Biblioteca,
+  Alimentos (TACO), Compras, Planos, Perfil, Paleolítico Plus.
+- **Versão instalada visível** no fim da tela (ex.: "v1.3 (grátis)"),
+  assinatura discreta do criador e convite ao Plus como item de menu,
+  sem bloquear nenhuma função.
+
 **Perfil / Inicialização**
 - Quiz de anamnese (seção 4), completude do perfil, arquétipo, metas aplicadas e preferências do agente, editáveis a qualquer momento.
+- **Versão instalada visível** também no Perfil.
 
 ### 4. Quiz de inicialização (anamnese)
 
@@ -273,6 +343,27 @@ Salvar na memória do Muse receptor na instalação, para valerem em toda conver
 - **Regra do horário:** se a pessoa informar uma hora específica ("comi às 12h30, esqueci de mandar"), vale a hora informada, mesmo que a foto chegue depois. Se não houver hora informada, vale a **hora do envio** da foto/mensagem como hora da refeição. Isso vale também ao revisar fotos anteriores para reconstruir jejuns passados.
 - **Jejum automático:** quando a pessoa disser que uma refeição é a **última do dia**, o jejum começa naquele horário; quando disser que é a **primeira / quebra de jejum**, o jejum termina naquele horário. O sistema calcula sozinho a duração (última refeição de um dia até a primeira do dia seguinte), a etapa alcançada e os marcos, e registra no histórico — sem a pessoa precisar iniciar ou parar cronômetro manualmente. Nunca inventar horário de início ou fim: sem registro, não há jejum calculado.
 - **Quebra de jejum:** se a pessoa adotar essa estratégia no perfil, orientar a quebra priorizando proteína e gordura, com pouco carboidrato, e registrar como foi.
+- **Reconciliação antes de fechar o dia:** refeição relatada tarde entra
+  no registro **antes** de fechar o jejum e o total do dia; se ela muda
+  a última/primeira refeição, recalcular jejum, score e totais a partir
+  dos registros reais. Porção ambígua na foto/texto: **perguntar antes
+  de registrar**, nunca chutar em silêncio. Quantidade informada pela
+  pessoa prevalece sobre estimativa posterior; peso de balança
+  informado prevalece sobre estimativa da foto.
+- **Estimativas rotuladas:** macros estimados da foto e gasto/intensidade
+  estimados do treino entram marcados como **estimativa corrigível**,
+  separados do que foi informado e do que foi calculado por código.
+- **Treino guiado pelo chat:** durante a sessão, a pessoa manda exercício,
+  carga e repetições (texto ou foto) e o agente registra na sessão do
+  dia, confirmando em resumo curto. Pode **sugerir o próximo exercício**
+  a partir do que já foi feito e das limitações informadas, mas a
+  sugestão nunca substitui nem apaga o que a pessoa realmente fez — se
+  ela mantiver outra carga/exercício, o registro segue o real. Ao
+  fechar, pedir a **avaliação pós-treino** (intensidade/esforço, cansaço,
+  duração e observações) e gravar junto da sessão, visível na tela
+  Treinos. **Dores e limitações informadas são respeitadas:** dor nova
+  ou limitação relatada interrompe a sugestão daquele movimento e
+  recomenda profissional de saúde, sem diagnosticar nem prescrever.
 - **Água:** registrar em ml, com hora; somar no anel do dia e na meta.
 - **Pesagem e avaliação:** registrar peso com data e contexto (ex.: em jejum, de manhã) e avaliação física sempre com o método, sem misturar métodos.
 - **Economia de conversa:** tudo o que pode ser calculado por código e indicadores (score, XP, conquistas, etapas do jejum, médias, sequências, gráficos) é calculado pelo sistema, não pelo chat. O chat captura foto, hora, água, peso e decisões — e devolve confirmação curta do que foi registrado e do efeito no painel.
@@ -299,7 +390,7 @@ O Paleolítico no Muse é um **espaço pessoal, de um usuário só**, com os dad
 
 O Muse receptor confere antes de entregar; a pessoa pode conferir depois:
 
-- [ ] Todas as telas abrem: Hoje, Jejum, Evolução, Galeria, Rituais, Biblioteca, Alimentos (TACO), Compras, Planos e Perfil — sem rolagem horizontal no celular.
+- [ ] Todas as telas abrem: Hoje, Jejum, Treinos, Evolução, Galeria, Mais, Rituais, Biblioteca, Alimentos (TACO), Compras, Planos e Perfil — sem rolagem horizontal no celular. Card de Treinos em Hoje e Treinos como primeira entrada do menu Mais, na ordem por frequência.
 - [ ] Sistema vazio de dados pessoais: nenhuma refeição, jejum, foto, peso ou meta de outra pessoa; rituais padrão presentes e nenhum concluído; lista base de compras com 20 itens.
 - [ ] Quiz: dá para avançar, voltar, **pular etapas sem perder respostas**, sair e **retomar do rascunho**; veredito separa informado/estimado/calculado e só aplica metas pelo botão.
 - [ ] Jejum: registrar uma última refeição inicia o contador ao vivo; as etapas (Digestão → Glicogênio → Mobilização → Cetose → Autofagia → Renovação) aparecem com marcos; registrar a primeira refeição fecha o jejum com duração e etapa alcançada no histórico.
@@ -307,12 +398,12 @@ O Muse receptor confere antes de entregar; a pessoa pode conferir depois:
 - [ ] Paleo Score, XP, patentes e conquistas calculam só de registros reais (tudo zerado/bloqueado no início).
 - [ ] Água registrada em ml soma no anel do dia; compras marcam/desmarcam/duplicam; rituais concluem e o dia pode fechar em "Domínio Completo".
 - [ ] Regras de operação salvas na memória (horário informado prevalece; sem hora, vale a hora do envio; confirmação de porções antes de registrar).
-- [ ] Versão instalada registrada: **v1.2 (grátis) (12/12/2026)**.
+- [ ] Versão instalada registrada e **visível em Mais e em Perfil**: **v1.3 (grátis) (16/12/2026)**.
 - [ ] Assinatura discreta presente só em Perfil, fim do quiz e Mais; convite ao Plus sem bloquear função.
 
 ### Checklist visual de aceitação (obrigatório antes de entregar)
 
-Conferir uma **captura mobile da tela Hoje** contra os tokens da seção 1. Se qualquer item divergir, corrigir e conferir de novo antes de dizer que instalou:
+Conferir **capturas mobile de Hoje, Treinos, Jejum e Mais** contra os tokens da seção 1 e as microinterações da seção 1.3 (pulsar ao confirmar, modal com fundo escurecido/desfocado, alvo ≥44 px, resposta <400 ms, uso frequente sem animação, `prefers-reduced-motion`). Se qualquer item divergir, corrigir e conferir de novo antes de dizer que instalou:
 
 - [ ] Tab bar só com ícones lucide em traço fino (House, Flame, ChartNoAxesCombined/TrendingUp, Images, Ellipsis), ativo em brasa, **nenhum emoji** de navegação ou interface.
 - [ ] Data em pt-BR com caixa normal ("sábado, 12 de dezembro"), título "Hoje" em 34 px/700, corpo em 15 px — sem textos grandes demais.
@@ -327,75 +418,90 @@ Conferir uma **captura mobile da tela Hoje** contra os tokens da seção 1. Se q
 
 ## Atualizações e versão
 
-- **Versão instalada:** v1.2 (grátis) (12/12/2026). O sistema guarda esse campo em Configurações/Perfil.
-- Quem instalou a **v1.0 ou a v1.1** atualiza com o **prompt de atualização para a v1.2** abaixo: ele aplica o Design System exato, o padrão aprovado, a assinatura discreta e o convite ao Plus ao espaço já instalado, sem reinstalar e sem apagar dados.
-- Uma futura **v1.3, v2.0…** chega como um **novo documento de atualização** (ou nova versão deste instalador) descrevendo só o que muda. A pessoa anexa o documento novo, cola o prompt de atualização abaixo e **aprova** a aplicação.
-- Atualização **preserva todos os dados**: refeições, fotos, jejuns, avaliações, rituais, compras e perfil nunca são apagados nem recriados do zero. Se uma mudança exigir migrar dados, o Muse explica antes e só executa com aprovação.
-- Quem distribui o Paleolítico controla as versões por este documento: cada cliente recebe a versão nova quando fizer sentido, e o campo de versão instalada mostra em qual versão cada um está.
+- **Versão instalada:** v1.3 (grátis) (16/12/2026). O sistema guarda esse
+  campo e o mostra **visível em Mais e em Perfil**.
+- Quem instalou a **v1.2** atualiza com o **prompt delta v1.2 → v1.3**
+  abaixo. Quem ainda está na **v1.0 ou v1.1** usa o mesmo prompt: ele
+  aplica também o Design System exato, o padrão aprovado, a assinatura
+  discreta e o convite ao Plus. Ninguém precisa reinstalar.
+- Uma futura **v1.4, v2.0…** chega como um **novo documento de atualização**
+  (ou nova versão deste instalador) descrevendo só o que muda. A pessoa
+  cola o prompt de atualização e **aprova** a aplicação — não há push
+  automático para o Muse de outra pessoa.
+- Atualização **preserva todos os dados**: refeições, fotos, jejuns,
+  água, treinos e exercícios, avaliações, rituais, compras e perfil
+  nunca são apagados nem recriados do zero. Treinos antigos simples são
+  migrados para o modelo com exercícios preservando data, tipo,
+  duração, esforço e observações. Se uma mudança exigir migrar dados, o
+  Muse explica antes e só executa com aprovação.
+- Toda atualização conta os registros **antes e depois** e mostra lado a
+  lado; se qualquer número diminuir, para e avisa. E entrega **prints
+  mobile de Hoje, Treinos, Jejum e Mais** para conferência.
 
-### Prompt de atualização v1.0/v1.1 → v1.2 (para quem já instalou)
+### Prompt delta v1.2 → v1.3 (e v1.0/v1.1 → v1.3)
 
-Anexe este documento no chat do Muse onde o Paleolítico já está instalado e cole o prompt abaixo. Ele aplica o visual exato e o padrão aprovado da v1.2, a assinatura discreta e o convite ao Plus, sem tocar nos dados nem nas regras.
+Cole no chat do Muse onde o Paleolítico já está instalado, ou use o
+prompt equivalente do `PROMPT-INSTALACAO.md` apontando para o
+repositório público https://github.com/JuniorAlok/paleolitico-free
 
 ```text
-Corrija o visual do meu Paleolítico já instalado, aplicando o Design
-System exato da v1.1 do documento que anexei ("Paleolítico —
-Instalador v1.1", seção 1: "Design System exato — não interpretar,
-aplicar").
+Atualize meu Paleolítico já instalado para a v1.3, seguindo o
+documento que anexei ("Paleolítico — Instalador v1.3") — ou, se eu
+não anexei, lendo o INSTALADOR.md, o CHANGELOG.md e design/DESIGN.md
+do repositório público https://github.com/JuniorAlok/paleolitico-free
+Se não conseguir ler algum deles, pare e me diga qual faltou.
 
-Leia as seções 1, 1.1 e 1.2 inteiras e aplique os tokens e o padrão
-aprovado literalmente ao espaço que já existe, incluindo pouca
-informação ao mesmo tempo no mobile (detalhe atrás de "ver mais"),
-Paleo Score flutuante no canto superior direito, fotos de refeição em
-faixa fixa com no máximo 3 visíveis, assinatura discreta só em Perfil,
-fim do quiz e Mais, e convite ao Plus sem bloquear nenhuma função. Não reinstale, não recrie o banco e não apague nada:
-preserve todos os meus dados (refeições, fotos, jejuns, água, treinos,
-avaliações, rituais, compras e perfil) e não mude nenhuma regra de
-funcionamento. É só design.
+Não reinstale, não recrie o banco e não apague nada. Antes de mudar
+qualquer coisa, conte quantos registros eu tenho (refeições, fotos,
+jejuns, água, treinos e exercícios, avaliações, rituais, compras e
+perfil/quiz) e me mostre; no fim, conte de novo e mostre lado a
+lado. Se qualquer número diminuir, pare e me avise. Migre treinos
+antigos simples para o modelo novo preservando data, tipo, duração,
+esforço e observações, sem inventar exercícios retroativos.
 
-Correções obrigatórias:
-- Ícones somente lucide-react em traço fino, 22-24px na tab bar
-  (House, Flame, ChartNoAxesCombined ou TrendingUp, Images, Ellipsis),
-  ativo em brasa #E85D2A e inativo cinza. Remova qualquer emoji usado
-  como ícone de navegação ou interface.
-- Paleta exata: escura com fundo #0B0B0C, superfície #1C1C1E, elevada
-  #242426, texto #F5F5F7, secundário #98989F, borda
-  rgba(255,255,255,0.08), brasa #E85D2A, brasa suave #FF8A5C, sucesso
-  #30D158 e água #0A84FF; clara com fundo #F2F2F7, superfície #FFFFFF,
-  texto #1C1C1E e secundário #6E6E73. Sem arco-íris, roxo, marrom
-  lamacento ou gradiente genérico.
-- Anéis finos de 10-12px com trilha translúcida da própria cor, cores
-  fixas Jejum #E85D2A, Água #0A84FF, Atividade #30D158 e Hábitos
-  #FFD60A, sem bolinhas no topo quando o valor é zero e centro com o
-  Paleo Score sem sobreposição.
-- Tipografia de sistema estilo SF: data 13px em caixa normal pt-BR
-  ("sábado, 12 de dezembro"), título Hoje 34px/700, títulos de cartão
-  17-20px/600, corpo 15px, secundário 13px, números tabulares.
-  Página com margem de 16-20px, cartões com raio de 20px e padding de
-  16-18px, botões de 48px com raio de 14px (primário em brasa, texto
-  branco; secundários em superfície elevada), sem pílula gigante.
-- Herói de jejum em pedra escura #17130F, contador tabular grande,
-  etapas em trilha fina e estado vazio curto.
-- Tab bar de vidro fosco com blur, borda superior fina, rótulos de
-  11px e área segura inferior respeitada.
+Aplique o delta da v1.3 das seções 1.3, 2, 3 e 5: Treinos visível
+(card em Hoje, primeira entrada do menu Mais, tela Treinos com
+histórico por data e detalhe com exercícios, séries, carga,
+repetições, duração, intensidade e cansaço pós-treino), treino
+guiado pelo chat (registrar carga/reps durante a sessão, sugerir o
+próximo exercício sem nunca substituir o que eu realmente fiz,
+fechar com avaliação pós-treino e respeitar dores/limitações),
+menus por frequência (tab bar Hoje/Jejum/Evolução/Galeria/Mais;
+Mais nesta ordem: Treinos, Rituais, Biblioteca, Alimentos (TACO),
+Compras, Planos, Perfil, Paleolítico Plus), microinterações
+prioritárias (pulsar ao confirmar, modal com fundo
+escurecido/desfocado, alvo de pelo menos 44 px com a ação principal
+perto do polegar, resposta visual em menos de 400 ms, uso frequente
+sem animação, menos opções por tela, prefers-reduced-motion),
+regras de reconciliação (refeição relatada tarde entra antes de
+fechar jejum/total; porção ambígua pergunta antes de registrar;
+estimativas rotuladas e corrigíveis; horário informado vale, senão
+a hora do envio; jejum automático da última refeição até a primeira
+do dia seguinte) e versão instalada visível em Mais/Perfil.
 
-Ao terminar, confira Hoje, Jejum, Evolução e Galeria no mobile contra
-o checklist visual de aceitação do documento, nos temas claro e
-escuro, sem rolagem horizontal. Atualize o campo de versão instalada
-para v1.2 (grátis) (12/12/2026) e me mostre, em resumo curto, o que mudou no
-visual — confirmando que nenhum dado foi apagado.
+Se eu estiver na v1.0 ou v1.1, aplique também o Design System exato
+e o padrão aprovado das seções 1 e 1.1, a assinatura discreta só em
+Perfil, fim do quiz e Mais, e o convite ao Plus sem bloquear
+nenhuma função.
+
+Atualize o campo de versão para v1.3 (grátis) (16/12/2026), confira
+o checklist visual de aceitação e me devolva resumo curto com a
+contagem antes/depois, o que mudou e prints mobile de Hoje,
+Treinos, Jejum e Mais. Item do checklist que não passar, mostre sem
+esconder.
 ```
 
 ### Prompt curto de atualização
 
 ```text
-Atualize meu Paleolítico para a versão do documento que anexei.
-Leia o documento inteiro, aplique só o que mudou em relação à minha
-versão instalada, preserve todos os meus dados (refeições, fotos,
-jejuns, avaliações, rituais, compras e perfil) e nunca apague
-registros. Se alguma mudança exigir migrar ou apagar algo, pare e me
-pergunte antes. Ao terminar, atualize o campo de versão instalada,
-confira as telas principais e me resuma o que mudou.
+Atualize meu Paleolítico para a v1.3 a partir de
+https://github.com/JuniorAlok/paleolitico-free , seguindo o prompt
+de atualização do PROMPT-INSTALACAO.md. Preserve todos os meus
+dados, conte os registros antes/depois, aplique Treinos visível
+(card em Hoje, primeira entrada em Mais, histórico por data com
+exercícios/cargas/reps), menus por frequência, microinterações e
+regras de reconciliação da v1.3. Atualize a versão visível para
+v1.3 (grátis) e me mostre prints de Hoje, Treinos, Jejum e Mais.
 ```
 
 ### Prompt de reparo
@@ -403,9 +509,10 @@ confira as telas principais e me resuma o que mudou.
 ```text
 Revise todo o meu sistema Paleolítico e corrija inconsistências sem
 apagar dados: jejuns que não batem com as refeições, horários fora de
-ordem, fotos sem refeição, score/XP/conquistas divergentes dos
-registros, telas com erro ou rolagem horizontal. Recalcule o que for
-calculável a partir dos registros reais. Não invente dado faltante —
-liste o que estiver faltando para eu decidir. Ao terminar, me mostre
-o que foi corrigido e o que ficou pendente.
+ordem, fotos sem refeição, treinos sem detalhe ou fora do histórico
+por data, score/XP/conquistas divergentes dos registros, telas com
+erro ou rolagem horizontal. Recalcule o que for calculável a partir
+dos registros reais. Não invente dado faltante — liste o que estiver
+faltando para eu decidir. Ao terminar, me mostre o que foi corrigido
+e o que ficou pendente.
 ```
