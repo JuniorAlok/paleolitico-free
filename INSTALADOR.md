@@ -1,4 +1,4 @@
-# Paleolítico — Instalador v1.5
+# Paleolítico — Instalador v1.5.1
 
 *19/12/2026 · Documento de instalação para um Muse novo*
 
@@ -83,7 +83,7 @@ Regras inegociáveis da instalação:
   fechado e dia parcial sinalizado fora do acumulado. Foto de refeição
   enviada no chat fica sempre anexada ao registro da refeição.
 - Registre a versão instalada, visível em Mais e em Perfil:
-  v1.5 (grátis) (19/12/2026).
+  v1.5.1 (grátis) (19/12/2026).
 - Inclua a assinatura discreta do criador exatamente como o documento manda (Perfil, fim do quiz e tela Mais) e as chamadas do Paleolítico Plus como convite, sem bloquear nenhuma função.
 - Aplique o padrão aprovado da seção 1.1: pouca informação ao mesmo tempo, detalhe atrás de "ver mais"/toque no mobile, Paleo Score flutuante fixo no canto superior direito e nada saindo dos limites da tela.
 - Se algo da especificação não puder ser feito neste Muse, diga
@@ -378,7 +378,7 @@ ajustou.
 **Mais**
 - Menu nesta ordem por frequência: **Treinos**, Rituais, Biblioteca,
   Alimentos (TACO), Compras, Planos, Perfil, Paleolítico Plus.
-- **Versão instalada visível** no fim da tela (ex.: "v1.5 (grátis)"),
+- **Versão instalada visível** no fim da tela (ex.: "v1.5.1 (grátis)"),
   assinatura discreta do criador e convite ao Plus como item de menu,
   sem bloquear nenhuma função.
 
@@ -470,13 +470,13 @@ O Muse receptor confere antes de entregar; a pessoa pode conferir depois:
 - [ ] Todas as telas abrem: Hoje, Jejum, Treinos, Evolução, Galeria, Mais, Rituais, Biblioteca, Alimentos (TACO), Compras, Planos e Perfil — sem rolagem horizontal no celular. Card de Treinos em Hoje e Treinos como primeira entrada do menu Mais, na ordem por frequência.
 - [ ] Sistema vazio de dados pessoais: nenhuma refeição, jejum, foto, peso ou meta de outra pessoa; rituais padrão presentes e nenhum concluído; lista base de compras com 20 itens.
 - [ ] Quiz: dá para avançar, voltar, **pular etapas sem perder respostas**, sair e **retomar do rascunho**; veredito separa informado/estimado/calculado e só aplica metas pelo botão.
-- [ ] Jejum: registrar uma última refeição inicia o contador ao vivo; as etapas (Digestão → Glicogênio → Mobilização → Cetose → Autofagia → Renovação) aparecem com marcos; registrar a primeira refeição fecha o jejum com duração e etapa alcançada no histórico.
+- [ ] Jejum (relógio automático, trava v1.5.1): o contador é derivação de tela da refeição com hora mais recente — sem botão iniciar e sem exigir jejum aberto no banco; qualquer refeição com hora zera/reinicia, aparece no herói da Hoje E no topo da Jejum com etapa atual, e avança entre dois prints com 1 min de diferença. Registrar uma última refeição inicia o contador ao vivo; as etapas (Digestão → Glicogênio → Mobilização → Cetose → Autofagia → Renovação) aparecem com marcos; registrar a primeira refeição fecha o jejum com duração e etapa alcançada no histórico.
 - [ ] Foto de refeição enviada no chat aparece na refeição e na **galeria**, no dia certo; busca e filtro "só com foto" funcionam.
 - [ ] Paleo Score, XP, patentes e conquistas calculam só de registros reais (tudo zerado/bloqueado no início).
 - [ ] Água registrada em ml soma no anel do dia; compras marcam/desmarcam/duplicam; rituais concluem e o dia pode fechar em "Domínio Completo".
 - [ ] Regras de operação salvas na memória (horário informado prevalece; sem hora, vale a hora do envio; confirmação de porções antes de registrar).
 - [ ] Saldo calórico: cartão em Hoje com acumulado e gráfico 7/14/30 dias; dia fechado em déficit pontua como meta (30 XP, 5 pontos do score); dia parcial sinalizado e fora do acumulado; selo de déficit/superávit com intensidade em Refeições, Histórico e Galeria; TMB e gasto estimado separados e rotulados.
-- [ ] Versão instalada registrada e **visível em Mais e em Perfil**: **v1.5 (grátis) (19/12/2026)**.
+- [ ] Versão instalada registrada e **visível em Mais e em Perfil**: **v1.5.1 (grátis) (19/12/2026)**.
 - [ ] Assinatura discreta presente só em Perfil, fim do quiz e Mais; convite ao Plus sem bloquear função.
 
 ### Checklist visual de aceitação (obrigatório antes de entregar)
@@ -496,7 +496,7 @@ Conferir **capturas mobile de Hoje, Treinos, Jejum e Mais** contra os tokens da 
 
 ## Atualizações e versão
 
-- **Versão instalada:** v1.5 (grátis) (19/12/2026). O sistema guarda esse
+- **Versão instalada:** v1.5.1 (grátis) (19/12/2026). O sistema guarda esse
   campo e o mostra **visível em Mais e em Perfil**.
 - Quem instalou a **v1.4** atualiza com o **prompt delta v1.4 → v1.5**
   abaixo. Quem ainda está na **v1.0, v1.1, v1.2 ou v1.3** usa o mesmo prompt:
@@ -566,7 +566,7 @@ Design System exato e o padrão aprovado das seções 1 e 1.1, a
 assinatura discreta só em Perfil, fim do quiz e Mais, e o convite
 ao Plus sem bloquear nenhuma função.
 
-Atualize o campo de versão para v1.5 (grátis) (19/12/2026), confira
+Atualize o campo de versão para v1.5.1 (grátis) (19/12/2026), confira
 o checklist visual de aceitação e me devolva resumo curto com a
 contagem antes/depois, o que mudou e prints mobile de Hoje, Jejum, Evolução, Galeria, Mais aberta e Treinos, nos dois modos. Item do checklist que não passar, mostre sem
 esconder.
@@ -581,7 +581,7 @@ de atualização do PROMPT-INSTALACAO.md. Preserve todos os meus
 dados, conte os registros antes/depois, aplique o saldo calórico
 (cartão em Hoje, gráfico 7/14/30 dias, déficit como meta, selo por
 dia, dia parcial fora do acumulado) e a foto de refeição sempre
-anexada ao registro. Atualize a versão visível para v1.5 (grátis)
+anexada ao registro. Atualize a versão visível para v1.5.1 (grátis)
 e me mostre prints de Hoje, Treinos, Jejum e Mais.
 ```
 

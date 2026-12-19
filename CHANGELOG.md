@@ -1,5 +1,17 @@
 # Paleolítico — Changelog
 
+## v1.5.1 (grátis) — 19/12/2026
+
+- **Relógio automático do jejum travado como derivação de tela:** o
+  contador ao vivo (HH:MM:SS, etapa atual das 6, meta de 16 h) deriva da
+  refeição com hora mais recente — sem botão iniciar, sem exigir jejum
+  aberto no banco; qualquer refeição com hora zera/reinicia a contagem.
+  Aparece no herói da Hoje e no topo da tela Jejum com o mesmo estado.
+  Sem refeição com hora nas últimas 72 h, estado vazio honesto; proibido
+  herói permanente "Nenhum jejum em curso" havendo refeição recente.
+  Checklist de aceite exige dois prints com 1 min de diferença mostrando
+  o contador avançar. Atualização preserva dados.
+
 ## v1.5 (grátis) — 19/12/2026
 
 Trava de fidelidade e paridade funcional. A v1.4 permitiu instalações

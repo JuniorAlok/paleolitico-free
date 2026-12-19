@@ -1,4 +1,4 @@
-# Paleolítico — Prompt de instalação v1.5 (grátis)
+# Paleolítico — Prompt de instalação v1.5.1 (grátis)
 
 Você **não precisa de conta no GitHub**. O repositório é público:
 https://github.com/JuniorAlok/paleolitico-free
@@ -19,7 +19,7 @@ Leia integralmente, antes de começar, estes arquivos do repositório:
 Se não conseguir ler algum deles, pare e me diga qual faltou; não
 invente o conteúdo e não use outra fonte.
 
-Depois siga integralmente o INSTALADOR.md v1.5, com a trava de fidelidade da seção 1.5 e de design/DESIGN.md (tema adaptativo com tokens exatos dos dois modos, ordem tela a tela, Mais como folha modal, paridade funcional completa operante, base calórica calculada do quiz sem o cartão Saldo pedir base, checklist de aceite visual print a print nos dois modos): crie o espaço/app
+Depois siga integralmente o INSTALADOR.md v1.5.1, com a trava de fidelidade da seção 1.5 e de design/DESIGN.md (tema adaptativo com tokens exatos dos dois modos, ordem tela a tela, Mais como folha modal, paridade funcional completa operante, base calórica calculada do quiz sem o cartão Saldo pedir base, checklist de aceite visual print a print nos dois modos): crie o espaço/app
 "Paleolítico - Alimentação Paleolítica" com banco de dados próprio e
 vazio, todas as telas e regras da especificação, o Design System
 exato e o padrão aprovado aplicados literalmente (ícones lucide sem
@@ -37,7 +37,7 @@ editável), foto de refeição sempre anexada ao registro da refeição,
 assinatura discreta do criador só em Perfil, fim do quiz e tela
 Mais, convite ao Paleolítico Plus sem bloquear nenhuma função,
 regras de operação salvas na sua memória e versão registrada e
-visível em Mais/Perfil como v1.5 (grátis) (19/12/2026).
+visível em Mais/Perfil como v1.5.1 (grátis) (19/12/2026).
 
 Não invente nenhum dado meu (refeições, jejuns, fotos, peso, medidas,
 treinos ou metas) e não importe dados de terceiros: o sistema nasce
@@ -52,7 +52,7 @@ guiando-me pela primeira etapa. Resumo curto do que foi criado; sem
 confirmações intermediárias desnecessárias.
 ```
 
-## Já instalou? Atualização para a v1.5 sem perder dados
+## Já instalou? Atualização para a v1.5.1 sem perder dados
 
 Vale para quem está na **v1.3** e também para quem ainda está na
 **v1.0, v1.1 ou v1.2** — o mesmo prompt aplica tudo o que falta até a
@@ -60,10 +60,10 @@ v1.4, **preservando todos os dados existentes** (refeições, fotos,
 jejuns, água, treinos, avaliações, rituais, compras e perfil).
 
 ```text
-Atualize meu Paleolítico já instalado para a v1.5, a partir do
+Atualize meu Paleolítico já instalado para a v1.5.1, a partir do
 repositório público https://github.com/JuniorAlok/paleolitico-free
 
-Leia integralmente, antes de começar, o INSTALADOR.md v1.5 (em
+Leia integralmente, antes de começar, o INSTALADOR.md v1.5.1 (em
 especial as seções 1, 1.1, 1.3, 1.4, 2, 3 e 5 e "Atualizações e
 versão"), o CHANGELOG.md e os arquivos design/DESIGN.md e
 design/ASSINATURA.md. Se não conseguir ler algum deles, pare e me
@@ -75,7 +75,7 @@ jejuns, água, treinos e exercícios, avaliações, rituais, compras e
 perfil/quiz) e me mostre; no fim, conte de novo e mostre lado a
 lado. Se qualquer número diminuir, pare e me avise.
 
-Aplique a trava de fidelidade da v1.5 (seção 1.5 e design/DESIGN.md) e o delta da v1.4: saldo calórico com cartão em Hoje (saldo
+Aplique a trava de fidelidade da v1.5 (seção 1.5 e design/DESIGN.md), a trava do relógio automático do jejum da v1.5.1 (contador derivado da refeição com hora mais recente, ao vivo no herói da Hoje e no topo da Jejum, sem botão iniciar) e o delta da v1.4: saldo calórico com cartão em Hoje (saldo
 acumulado, sequência, média por dia fechado, gráfico divergente
 7/14/30 dias com linha de acumulado), déficit de dia fechado como
 meta batida (30 XP e 5 pontos do Paleo Score, igual às 16h de
@@ -101,7 +101,7 @@ Design System exato, o padrão aprovado, a assinatura discreta só em
 Perfil, fim do quiz e Mais, e o convite ao Plus sem bloquear
 nenhuma função.
 
-Atualize o campo de versão para v1.5 (grátis) (19/12/2026), confira
+Atualize o campo de versão para v1.5.1 (grátis) (19/12/2026), confira
 o checklist visual de aceitação e me devolva resumo curto com a
 contagem antes/depois, o que mudou e prints mobile de Hoje,
 Treinos, Jejum e Mais para eu conferir. Item do checklist que não
@@ -111,13 +111,13 @@ passar, mostre sem esconder.
 ## Prompt curto de atualização (para mandar para outra pessoa)
 
 ```text
-Atualize meu Paleolítico para a v1.5 a partir de
+Atualize meu Paleolítico para a v1.5.1 a partir de
 https://github.com/JuniorAlok/paleolitico-free , seguindo o prompt
 de atualização do PROMPT-INSTALACAO.md. Preserve todos os meus
 dados, conte os registros antes/depois, aplique o saldo calórico
 (cartão em Hoje, gráfico 7/14/30 dias, déficit como meta, selo por
 dia, dia parcial fora do acumulado) e a foto de refeição sempre
-anexada ao registro. Atualize a versão visível para v1.5 (grátis)
+anexada ao registro. Atualize a versão visível para v1.5.1 (grátis)
 e me mostre prints de Hoje, Jejum, Evolução, Galeria, Mais e Treinos.
 ```
 

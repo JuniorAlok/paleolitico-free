@@ -1,4 +1,4 @@
-# Paleolítico — v1.5 (grátis)
+# Paleolítico — v1.5.1 (grátis)
 
 Sistema pessoal de alimentação paleolítica, jejum, hidratação, treino,
 rituais e evolução corporal dentro do seu Muse. Você manda a foto da

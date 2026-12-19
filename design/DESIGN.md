@@ -1,4 +1,4 @@
-# Paleolítico — Design System (trava de fidelidade v1.5)
+# Paleolítico — Design System (trava de fidelidade v1.5.1)
 
 *Referência: painel original do criador, conferido tela a tela em
 19/12/2026. Não interpretar, não "melhorar", não simplificar: reproduzir.
@@ -39,6 +39,23 @@ Os dois modos têm tokens próprios e obrigatórios:
   de 16 h fecha às HH:MM" (ou "Meta de 16 h batida ✓"); trilha segmentada
   de 6 marcos; rodapé "Desde a última refeição · “título” · data às HH:MM…"
   + botão contornado "Histórico de jejuns".
+- **Relógio automático é derivação de tela, não registro (trava v1.5.1):**
+  o contador NÃO depende de jejum aberto no banco nem de botão iniciar.
+  Ele deriva, a cada segundo, da refeição com hora mais recente (hora
+  informada vale; sem informar, hora do envio da foto/mensagem) até agora
+  — qualquer refeição com hora zera e reinicia a contagem, inclusive a
+  primeira do dia; `isLast` só acrescenta "marcada como última do dia"
+  ao rodapé. Se houver jejum aberto manual sem refeição posterior, conta
+  dele (meta do protocolo; derivado de refeição, meta fixa de 16 h).
+  Refeição sem hora é ignorada. Sem refeição com hora, ou última há mais
+  de 72 h: estado vazio honesto e curto com botão "Abrir a aba Jejum",
+  sem inventar início. **Proibido** herói permanente "Nenhum jejum em
+  curso" quando há refeição com hora nas últimas 72 h. O mesmo estado
+  derivado aparece no topo da tela Jejum (relógio + etapa + meta), com
+  iniciar manual como ação secundária — nunca Hoje dizendo "ao vivo" e
+  Jejum pedindo para iniciar. Aceite: registrar refeição com hora faz o
+  contador nascer/zerar nela e avançar entre dois prints com 1 min de
+  diferença.
 - Etapas: Digestão 0–4h, Uso do glicogênio 4–8h, Mobilização de gordura
   8–12h, Cetose 12–16h, Autofagia 16–24h, Renovação e autoperformance 24h+.
 - Sem refeição com hora recente: estado vazio honesto e curto com botão
@@ -206,6 +223,9 @@ Antes de entregar, capture mobile de **Hoje, Jejum, Evolução, Galeria,
 Mais (folha aberta) e Treinos** nos dois modos (claro e escuro) e confira
 item a item contra este arquivo: tokens exatos, ordem dos blocos, tab bar,
 Score flutuante, herói escuro, anéis compactos, saldo sem pedir base,
-Mais como folha na ordem exata, sem rolagem horizontal, sem emoji-ícone.
+Mais como folha na ordem exata, sem rolagem horizontal, sem emoji-ícone,
+relógio automático do jejum contando ao vivo no herói da Hoje e no topo
+da Jejum (dois prints com 1 min de diferença mostrando o contador
+avançar; refeição com hora registrada zera/reinicia a contagem).
 Divergiu em qualquer item: corrija e capture de novo. Só entregue com o
 checklist inteiro verde, mostrando os prints à pessoa.
