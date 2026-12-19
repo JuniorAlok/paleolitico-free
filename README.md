@@ -1,4 +1,4 @@
-# Paleolítico — v1.3 (grátis)
+# Paleolítico — v1.4 (grátis)
 
 Sistema pessoal de alimentação paleolítica, jejum, hidratação, treino,
 rituais e evolução corporal dentro do seu Muse. Você manda a foto da
@@ -17,8 +17,8 @@ vazio: nenhum dado de outra pessoa é copiado.
 4. Responda o quiz de inicialização (tudo pulável) e faça o primeiro
    registro mandando a foto da próxima refeição no chat.
 
-Já instalou a v1.0, a v1.1 ou a v1.2? Use o prompt de atualização
-para a v1.3 do `PROMPT-INSTALACAO.md`: ele preserva todos os seus
+Já instalou a v1.0, a v1.1, a v1.2 ou a v1.3? Use o prompt de atualização
+para a v1.4 do `PROMPT-INSTALACAO.md`: ele preserva todos os seus
 dados, conta os registros antes/depois e pede prints de conferência.
 
 ## O que você recebe
@@ -26,7 +26,12 @@ dados, conta os registros antes/depois e pede prints de conferência.
 - Painel "Hoje" minimalista com anéis do dia e Paleo Score flutuante.
 - Jejum ao vivo com as etapas no organismo e histórico automático:
   última refeição inicia, primeira refeição encerra, sem cronômetro manual.
-- Refeições por foto com galeria por dia, água e rituais.
+- Refeições por foto com galeria por dia, água e rituais — toda foto de
+  refeição enviada fica anexada ao registro daquela refeição.
+
+- **Saldo calórico:** cartão em Hoje com saldo acumulado e gráfico de
+  7/14/30 dias; dia fechado em déficit conta como meta batida, igual às
+  16h de jejum, com selo de déficit/superávit e intensidade em cada dia.
 - **Treinos visível:** card em Hoje, primeira entrada do menu Mais,
   tela própria com histórico por data, exercícios, séries, carga,
   repetições, intensidade e cansaço pós-treino — inclusive com

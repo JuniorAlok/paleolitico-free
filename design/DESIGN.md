@@ -1,6 +1,6 @@
 # Paleolítico — Design System (tokens fechados)
 
-*Tokens do Instalador v1.3 (16/12/2026), sobre a base aprovada em
+*Tokens do Instalador v1.4 (19/12/2026), sobre a base aprovada em
 12/12/2026. Não interpretar: aplicar literalmente.
 Este arquivo viaja no repositório porque as skills de design do Muse do Junior
 não existem no Muse do cliente.*
@@ -47,7 +47,7 @@ não existem no Muse do cliente.*
 - Menu **Mais**, nesta ordem exata: **Treinos** (primeira entrada), Rituais,
   Biblioteca, Alimentos (TACO), Compras, Planos, Perfil, Paleolítico Plus.
 - Card de Treinos também na tela Hoje, tocável, levando à tela Treinos.
-- Versão instalada visível em Mais e em Perfil (ex.: "v1.3 (grátis)").
+- Versão instalada visível em Mais e em Perfil (ex.: "v1.4 (grátis)").
 
 ## Estados vazios
 - Honestos e curtos; nunca números inventados nem texto longo para ocupar espaço.
@@ -99,4 +99,18 @@ não existem no Muse do cliente.*
 - Histórico diário: linhas minimalistas tocáveis que abrem o detalhe.
 - **Nada sai dos limites**: sem campo/texto sobreposto em 360–430 px nem
   desktop; formulário em grade limpa com rótulos curtos.
-- Este padrão vale para painel, página de convite e clones (instalador v1.3).
+- Este padrão vale para painel, página de convite e clones (instalador v1.4).
+
+## Saldo calórico (v1.4)
+
+- Cartão "Saldo calórico" na tela Hoje, abaixo dos anéis: saldo
+  acumulado em número tabular grande, sequência e média por dia em
+  texto secundário, gráfico divergente fino de 7/14/30 dias com linha
+  de acumulado — déficit abaixo do zero em verde de sucesso, superávit
+  acima em brasa suave, sem arco-íris.
+- Selo do dia (Refeições, Histórico diário e Galeria): valor assinado
+  ("−916 kcal" / "+414 kcal" são exemplos ilustrativos) + intensidade,
+  ao lado do jejum, em uma linha. Dia parcial aparece sinalizado como
+  parcial, fora do acumulado.
+- TMB basal e gasto estimado do dia aparecem separados e rotulados
+  como estimativa; base calórica editável nas configurações.

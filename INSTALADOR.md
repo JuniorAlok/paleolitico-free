@@ -1,15 +1,18 @@
-# Paleolítico — Instalador v1.3
+# Paleolítico — Instalador v1.4
 
-*16/12/2026 · Documento de instalação para um Muse novo*
+*19/12/2026 · Documento de instalação para um Muse novo*
 
-> **Novidade da v1.3:** Treinos visível (card em Hoje, primeira entrada
-> do menu Mais, tela própria com histórico por data, exercícios, séries,
-> carga e repetições), treino guiado pelo chat, menus por frequência,
-> microinterações prioritárias, regras de reconciliação e versão
-> instalada visível em Mais/Perfil. Quem instalou a v1.0, a v1.1 ou a
-> v1.2 não precisa reinstalar: use o **prompt de atualização para a
-> v1.3** no fim deste documento, que preserva todos os dados, conta os
-> registros antes/depois e pede prints de Hoje, Treinos, Jejum e Mais.
+> **Novidade da v1.4:** saldo calórico — cartão em Hoje com saldo
+> acumulado e gráfico de 7/14/30 dias, dia fechado em déficit contando
+> como meta batida (igual às 16h de jejum), selo de déficit/superávit
+> com intensidade em cada dia e foto de refeição sempre anexada ao
+> registro. Mantém tudo da v1.3: Treinos visível, treino guiado pelo
+> chat, menus por frequência, microinterações prioritárias, regras de
+> reconciliação e versão instalada visível em Mais/Perfil. Quem
+> instalou a v1.0, a v1.1, a v1.2 ou a v1.3 não precisa reinstalar:
+> use o **prompt de atualização para a v1.4** no fim deste documento,
+> que preserva todos os dados, conta os registros antes/depois e pede
+> prints de Hoje, Treinos, Jejum e Mais.
 
 ## O que é
 
@@ -25,7 +28,8 @@ Para quem segue (ou quer seguir) alimentação paleolítica com jejum intermiten
 
 - Painel "Hoje" com anéis do dia, Paleo Score e diretriz do dia.
 - Painel de jejum ao vivo, contando segundo a segundo, com as etapas do jejum no organismo e marcos que se preenchem conforme você avança.
-- Registro de refeições por foto ou texto no chat, com galeria organizada por dia.
+- Registro de refeições por foto ou texto no chat, com galeria organizada por dia — toda foto de refeição enviada fica anexada ao registro daquela refeição.
+- **Saldo calórico:** cartão em Hoje com saldo acumulado, sequência, média por dia e gráfico divergente de 7/14/30 dias com linha de acumulado; dia fechado em déficit é meta batida, igual às 16h de jejum.
 - **Treinos visível:** card em Hoje, primeira entrada do menu Mais e tela
   própria com histórico por data, exercícios, séries, carga, repetições,
   intensidade e cansaço pós-treino, com registro guiado pelo chat.
@@ -45,7 +49,7 @@ Anexe este documento em um chat novo do seu Muse e cole o prompt abaixo. É um c
 
 ```text
 Instale o Paleolítico neste Muse, do zero, seguindo integralmente o
-documento que anexei ("Paleolítico — Instalador v1.3").
+documento que anexei ("Paleolítico — Instalador v1.4").
 
 Leia o documento inteiro antes de começar. Depois crie o espaço/app
 interativo "Paleolítico - Alimentação Paleolítica", com banco de dados
@@ -73,8 +77,13 @@ Regras inegociáveis da instalação:
   tela Treinos com histórico por data e detalhe (exercícios, séries,
   carga, repetições, duração, intensidade, cansaço pós-treino), menus
   por frequência e microinterações prioritárias da seção 1.3.
+- Crie o saldo calórico da seção 1.4: cartão em Hoje, gráfico 7/14/30
+  dias com acumulado, déficit como meta (30 XP e 5 pontos do Paleo
+  Score), selo de déficit/superávit com intensidade em cada dia
+  fechado e dia parcial sinalizado fora do acumulado. Foto de refeição
+  enviada no chat fica sempre anexada ao registro da refeição.
 - Registre a versão instalada, visível em Mais e em Perfil:
-  v1.3 (grátis) (16/12/2026).
+  v1.4 (grátis) (19/12/2026).
 - Inclua a assinatura discreta do criador exatamente como o documento manda (Perfil, fim do quiz e tela Mais) e as chamadas do Paleolítico Plus como convite, sem bloquear nenhuma função.
 - Aplique o padrão aprovado da seção 1.1: pouca informação ao mesmo tempo, detalhe atrás de "ver mais"/toque no mobile, Paleo Score flutuante fixo no canto superior direito e nada saindo dos limites da tela.
 - Se algo da especificação não puder ser feito neste Muse, diga
@@ -94,7 +103,7 @@ do que foi criado; sem confirmações intermediárias desnecessárias.
 
 ### 1. Design System exato — não interpretar, aplicar
 
-Esta seção é obrigatória e fechada. Os tokens abaixo são a base de design aprovada (origem v1.1, mantida na v1.3): não substituir por uma interpretação própria de "visual Apple premium", não trocar cores "parecidas", não aumentar cartões e textos para preencher a tela. Experiência de aplicativo Apple/iOS, mobile-first, tecnológica e premium, apresentável em captura de tela — obtida aplicando estes tokens, não improvisando.
+Esta seção é obrigatória e fechada. Os tokens abaixo são a base de design aprovada (origem v1.1, mantida na v1.4): não substituir por uma interpretação própria de "visual Apple premium", não trocar cores "parecidas", não aumentar cartões e textos para preencher a tela. Experiência de aplicativo Apple/iOS, mobile-first, tecnológica e premium, apresentável em captura de tela — obtida aplicando estes tokens, não improvisando.
 
 **Ícones**
 
@@ -198,6 +207,38 @@ Nenhuma trava de função, paywall ou contagem regressiva. Nenhuma promessa de r
 - **Acessibilidade:** respeitar `prefers-reduced-motion` desligando
   animações decorativas, sem depender só da animação para comunicar estado.
 
+### 1.4 Saldo calórico e fechamento do dia (v1.4)
+
+- **Saldo do dia** = consumo registrado − gasto estimado do dia. Negativo
+  é déficit; positivo, superávit. Tudo calculado por código a partir dos
+  registros reais — sem registro, sem saldo inventado.
+- **Gasto estimado transparente:** TMB basal separada do gasto do dia.
+  Gasto do dia = base calórica editável (dia leve, sem treino) + gasto
+  estimado dos treinos registrados naquele dia. Base, TMB e gasto são
+  estimativas rotuladas e corrigíveis nas configurações; a pessoa ajusta
+  a base à realidade dela. Sem base informada/confirmada, o cartão mostra
+  o que falta em vez de inventar número.
+- **Cartão "Saldo calórico" na tela Hoje**, abaixo dos anéis: saldo
+  acumulado dos dias fechados, sequência atual de dias em déficit, média
+  por dia fechado e gráfico divergente de **7/14/30 dias** com linha de
+  acumulado. Pouca informação ao mesmo tempo: detalhe atrás de toque.
+- **Déficit é meta batida:** dia fechado em déficit vale **30 XP e 5
+  pontos do Paleo Score**, igual às 16h de jejum, com conquistas próprias
+  de constância em déficit. A linguagem é de saldo a favor ("saldo comigo
+  mesmo"), nunca de punição ou culpa.
+- **Dia fechado x parcial:** só entra no acumulado, na sequência e na
+  média o dia com a **última refeição marcada**. Dia sem última refeição
+  é parcial: aparece sinalizado como parcial e fica fora do saldo até ser
+  fechado. Fechar o dia marca a última refeição registrada como última —
+  ação explícita da pessoa ou do agente a pedido dela, nunca automática
+  em silêncio sobre um dia que ela ainda pode completar.
+- **Selo do dia:** em Refeições, Histórico diário e Galeria, cada dia
+  fechado mostra déficit/superávit com **valor assinado e intensidade**
+  (leve/moderada/forte, pela proporção do gasto), ao lado do jejum do dia.
+- **Foto da refeição sempre anexada:** toda foto de refeição enviada no
+  chat é anexada ao registro daquela refeição e aparece na galeria; uma
+  refeição pode ter várias fotos e reenviar a mesma foto não duplica.
+
 ### 2. Banco de dados (nasce vazio)
 
 Banco próprio do espaço, com estas entidades, todas vazias na instalação:
@@ -219,7 +260,8 @@ Banco próprio do espaço, com estas entidades, todas vazias na instalação:
 - **Rituais e registros:** nome, categoria, ritmo do sol, ativo; conclusão por dia.
 - **Compras:** listas e itens (nome, categoria, quantidade, marcado).
 - **Planos e alertas:** metas e lembretes configurados pela pessoa.
-- **Configurações/metas:** proteína, água, janela/meta de jejum, meta de constância, preferências do agente, versão instalada.
+- **Configurações/metas:** proteína, água, jejum, constância, base calórica editável e TMB basal (estimativas rotuladas), preferências do agente, versão instalada.
+- **Saldo calórico (calculado, não digitado):** saldo por dia fechado, acumulado, sequência, média e intensidade derivam das refeições, da base calórica e dos treinos registrados; dia parcial fica fora do cálculo até fechar.
 
 **Sementes editáveis permitidas** (conteúdo de referência, não dado pessoal):
 
@@ -227,6 +269,20 @@ Banco próprio do espaço, com estas entidades, todas vazias na instalação:
 - Lista base de compras paleo: 20 itens por categoria (proteínas, gorduras boas, vegetais, frutas, temperos e básicos), totalmente editável.
 - Biblioteca ancestral inicial: artigos curtos sobre dieta paleo, jejum e suas etapas, sono, sol, água e eletrólitos, movimento e venenos modernos.
 - Base TACO inicial de alimentos paleo (carnes, ovos, peixes, vegetais, frutas, oleaginosas e gorduras) com valores por 100 g, busca e calculadora de porção (gramas → kcal e macros).
+
+**Ações do espaço (para o agente operar pelo chat):** o espaço declara
+ações nomeadas para o Muse registrar e consultar sem abrir o painel —
+refeições (listar/adicionar/editar/excluir, com hora e marcadores de
+primeira/última, e anexar foto à refeição de forma idempotente), jejuns
+(listar, iniciar/encerrar, recalcular pelas refeições, registrar jejum
+passado), água, treinos, avaliações, rituais, compras, planos, perfil/
+quiz (salvar respostas e fotos de anamnese, aplicar metas só com toque
+explícito), configurações (base calórica, proteína, água), progresso do
+dia e galeria por dia (ambos já com o saldo calórico do dia), e fechar
+dia(s) para o saldo marcando a última refeição. **Nenhuma ação de
+importação com dados de outra pessoa existe na instalação** — sementes,
+só as editáveis acima, idempotentes e sem sobrescrever o que a pessoa já
+ajustou.
 
 ### 3. Telas
 
@@ -239,6 +295,9 @@ Banco próprio do espaço, com estas entidades, todas vazias na instalação:
 - **Card de Treinos** tocável, levando à tela Treinos: mostra o treino de
   hoje se houver registro, ou o último treino e como registrar o próximo
   pelo chat. Estado vazio curto e honesto, sem número inventado.
+- **Cartão Saldo calórico** (seção 1.4): saldo acumulado, sequência,
+  média por dia fechado e gráfico 7/14/30 dias com acumulado; dia de hoje
+  parcial aparece sinalizado, sem entrar no acumulado.
 - Convite discreto de completude do perfil, se o quiz estiver incompleto, sem travar o uso.
 
 **Jejum**
@@ -270,7 +329,9 @@ Banco próprio do espaço, com estas entidades, todas vazias na instalação:
   primeiro registro pelo chat.
 
 **Galeria**
-- Organizada por dia: fotos das refeições, refeições e jejuns do dia na mesma linha do tempo.
+- Organizada por dia: fotos das refeições, refeições, jejuns e o selo de
+  saldo calórico (déficit/superávit com intensidade, ou parcial) do dia
+  na mesma linha do tempo.
 - Busca por texto, filtro "só com foto", toque na foto abre em tela cheia (lightbox) com data, hora e a refeição correspondente.
 - Foto enviada no chat aparece na refeição e na galeria; uma refeição pode ter várias fotos.
 
@@ -302,7 +363,7 @@ Banco próprio do espaço, com estas entidades, todas vazias na instalação:
 **Mais**
 - Menu nesta ordem por frequência: **Treinos**, Rituais, Biblioteca,
   Alimentos (TACO), Compras, Planos, Perfil, Paleolítico Plus.
-- **Versão instalada visível** no fim da tela (ex.: "v1.3 (grátis)"),
+- **Versão instalada visível** no fim da tela (ex.: "v1.4 (grátis)"),
   assinatura discreta do criador e convite ao Plus como item de menu,
   sem bloquear nenhuma função.
 
@@ -339,7 +400,8 @@ Objetivo: montar um perfil exclusivo da pessoa já na entrada, para o sistema e 
 
 Salvar na memória do Muse receptor na instalação, para valerem em toda conversa sobre o Paleolítico:
 
-- **Refeição por foto ou texto:** ao receber foto/texto de refeição, identificar os alimentos, estimar porções e macros e **confirmar data, hora e porções com a pessoa antes de registrar**. Só registrar após a confirmação (ou ajuste dela). A foto fica anexada à refeição e aparece na galeria.
+- **Refeição por foto ou texto:** ao receber foto/texto de refeição, identificar os alimentos, estimar porções e macros e **confirmar data, hora e porções com a pessoa antes de registrar**. Só registrar após a confirmação (ou ajuste dela). **Toda foto de refeição enviada fica anexada ao registro daquela refeição, sempre**, e aparece na galeria; uma refeição pode ter várias fotos.
+- **Saldo calórico e fechamento do dia:** ao registrar a última refeição, o dia fecha e o saldo entra no acumulado; dia em déficit é meta batida e deve ser celebrado como tal. Dia sem última refeição marcada é parcial e fica fora do saldo — se a pessoa relatar refeição tarde, reconciliar antes de fechar jejum, total e saldo do dia. Nunca fechar um dia por conta própria sem a pessoa indicar que foi a última refeição.
 - **Regra do horário:** se a pessoa informar uma hora específica ("comi às 12h30, esqueci de mandar"), vale a hora informada, mesmo que a foto chegue depois. Se não houver hora informada, vale a **hora do envio** da foto/mensagem como hora da refeição. Isso vale também ao revisar fotos anteriores para reconstruir jejuns passados.
 - **Jejum automático:** quando a pessoa disser que uma refeição é a **última do dia**, o jejum começa naquele horário; quando disser que é a **primeira / quebra de jejum**, o jejum termina naquele horário. O sistema calcula sozinho a duração (última refeição de um dia até a primeira do dia seguinte), a etapa alcançada e os marcos, e registra no histórico — sem a pessoa precisar iniciar ou parar cronômetro manualmente. Nunca inventar horário de início ou fim: sem registro, não há jejum calculado.
 - **Quebra de jejum:** se a pessoa adotar essa estratégia no perfil, orientar a quebra priorizando proteína e gordura, com pouco carboidrato, e registrar como foi.
@@ -398,7 +460,8 @@ O Muse receptor confere antes de entregar; a pessoa pode conferir depois:
 - [ ] Paleo Score, XP, patentes e conquistas calculam só de registros reais (tudo zerado/bloqueado no início).
 - [ ] Água registrada em ml soma no anel do dia; compras marcam/desmarcam/duplicam; rituais concluem e o dia pode fechar em "Domínio Completo".
 - [ ] Regras de operação salvas na memória (horário informado prevalece; sem hora, vale a hora do envio; confirmação de porções antes de registrar).
-- [ ] Versão instalada registrada e **visível em Mais e em Perfil**: **v1.3 (grátis) (16/12/2026)**.
+- [ ] Saldo calórico: cartão em Hoje com acumulado e gráfico 7/14/30 dias; dia fechado em déficit pontua como meta (30 XP, 5 pontos do score); dia parcial sinalizado e fora do acumulado; selo de déficit/superávit com intensidade em Refeições, Histórico e Galeria; TMB e gasto estimado separados e rotulados.
+- [ ] Versão instalada registrada e **visível em Mais e em Perfil**: **v1.4 (grátis) (19/12/2026)**.
 - [ ] Assinatura discreta presente só em Perfil, fim do quiz e Mais; convite ao Plus sem bloquear função.
 
 ### Checklist visual de aceitação (obrigatório antes de entregar)
@@ -418,13 +481,15 @@ Conferir **capturas mobile de Hoje, Treinos, Jejum e Mais** contra os tokens da 
 
 ## Atualizações e versão
 
-- **Versão instalada:** v1.3 (grátis) (16/12/2026). O sistema guarda esse
+- **Versão instalada:** v1.4 (grátis) (19/12/2026). O sistema guarda esse
   campo e o mostra **visível em Mais e em Perfil**.
-- Quem instalou a **v1.2** atualiza com o **prompt delta v1.2 → v1.3**
-  abaixo. Quem ainda está na **v1.0 ou v1.1** usa o mesmo prompt: ele
-  aplica também o Design System exato, o padrão aprovado, a assinatura
-  discreta e o convite ao Plus. Ninguém precisa reinstalar.
-- Uma futura **v1.4, v2.0…** chega como um **novo documento de atualização**
+- Quem instalou a **v1.3** atualiza com o **prompt delta v1.3 → v1.4**
+  abaixo. Quem ainda está na **v1.0, v1.1 ou v1.2** usa o mesmo prompt:
+  ele aplica também Treinos visível, menus por frequência,
+  microinterações, regras de reconciliação, o Design System exato, o
+  padrão aprovado, a assinatura discreta e o convite ao Plus. Ninguém
+  precisa reinstalar e nenhum dado é apagado.
+- Uma futura **v1.5, v2.0…** chega como um **novo documento de atualização**
   (ou nova versão deste instalador) descrevendo só o que muda. A pessoa
   cola o prompt de atualização e **aprova** a aplicação — não há push
   automático para o Muse de outra pessoa.
@@ -438,53 +503,55 @@ Conferir **capturas mobile de Hoje, Treinos, Jejum e Mais** contra os tokens da 
   lado; se qualquer número diminuir, para e avisa. E entrega **prints
   mobile de Hoje, Treinos, Jejum e Mais** para conferência.
 
-### Prompt delta v1.2 → v1.3 (e v1.0/v1.1 → v1.3)
+### Prompt delta v1.3 → v1.4 (e v1.0/v1.1/v1.2 → v1.4)
 
 Cole no chat do Muse onde o Paleolítico já está instalado, ou use o
 prompt equivalente do `PROMPT-INSTALACAO.md` apontando para o
 repositório público https://github.com/JuniorAlok/paleolitico-free
 
 ```text
-Atualize meu Paleolítico já instalado para a v1.3, seguindo o
-documento que anexei ("Paleolítico — Instalador v1.3") — ou, se eu
+Atualize meu Paleolítico já instalado para a v1.4, seguindo o
+documento que anexei ("Paleolítico — Instalador v1.4") — ou, se eu
 não anexei, lendo o INSTALADOR.md, o CHANGELOG.md e design/DESIGN.md
 do repositório público https://github.com/JuniorAlok/paleolitico-free
-Se não conseguir ler algum deles, pare e me diga qual faltou.
+Se não conseguir ler algum deles, pare e me diga qual faltou; não
+invente o conteúdo.
 
 Não reinstale, não recrie o banco e não apague nada. Antes de mudar
 qualquer coisa, conte quantos registros eu tenho (refeições, fotos,
 jejuns, água, treinos e exercícios, avaliações, rituais, compras e
 perfil/quiz) e me mostre; no fim, conte de novo e mostre lado a
-lado. Se qualquer número diminuir, pare e me avise. Migre treinos
-antigos simples para o modelo novo preservando data, tipo, duração,
-esforço e observações, sem inventar exercícios retroativos.
+lado. Se qualquer número diminuir, pare e me avise.
 
-Aplique o delta da v1.3 das seções 1.3, 2, 3 e 5: Treinos visível
-(card em Hoje, primeira entrada do menu Mais, tela Treinos com
-histórico por data e detalhe com exercícios, séries, carga,
-repetições, duração, intensidade e cansaço pós-treino), treino
-guiado pelo chat (registrar carga/reps durante a sessão, sugerir o
-próximo exercício sem nunca substituir o que eu realmente fiz,
-fechar com avaliação pós-treino e respeitar dores/limitações),
-menus por frequência (tab bar Hoje/Jejum/Evolução/Galeria/Mais;
-Mais nesta ordem: Treinos, Rituais, Biblioteca, Alimentos (TACO),
-Compras, Planos, Perfil, Paleolítico Plus), microinterações
-prioritárias (pulsar ao confirmar, modal com fundo
-escurecido/desfocado, alvo de pelo menos 44 px com a ação principal
-perto do polegar, resposta visual em menos de 400 ms, uso frequente
-sem animação, menos opções por tela, prefers-reduced-motion),
-regras de reconciliação (refeição relatada tarde entra antes de
-fechar jejum/total; porção ambígua pergunta antes de registrar;
-estimativas rotuladas e corrigíveis; horário informado vale, senão
-a hora do envio; jejum automático da última refeição até a primeira
-do dia seguinte) e versão instalada visível em Mais/Perfil.
+Aplique o delta da v1.4 (seção 1.4 e regras ligadas): saldo
+calórico com cartão em Hoje (saldo acumulado, sequência, média por
+dia fechado, gráfico divergente 7/14/30 dias com linha de
+acumulado), déficit de dia fechado como meta batida (30 XP e 5
+pontos do Paleo Score, igual às 16h de jejum, com conquistas
+próprias), selo de déficit/superávit com valor assinado e
+intensidade em Refeições, Histórico diário e Galeria, TMB basal
+separada do gasto estimado do dia (base calórica editável + treinos
+registrados, tudo rotulado como estimativa), dia parcial sinalizado
+e fora do acumulado até a última refeição ser marcada, ação de
+fechar dia(s) marcando a última refeição, e a regra de que toda
+foto de refeição enviada no chat fica anexada ao registro daquela
+refeição. Dias já fechados no meu histórico entram no saldo a
+partir dos registros existentes, sem inventar refeição, gasto ou
+fechamento que eu não tenha feito.
 
-Se eu estiver na v1.0 ou v1.1, aplique também o Design System exato
-e o padrão aprovado das seções 1 e 1.1, a assinatura discreta só em
-Perfil, fim do quiz e Mais, e o convite ao Plus sem bloquear
-nenhuma função.
+Se eu estiver na v1.2 ou anterior, aplique também o delta da v1.3:
+Treinos visível (card em Hoje, primeira entrada do menu Mais, tela
+Treinos com histórico por data e detalhe com exercícios, séries,
+carga, repetições, duração, intensidade e cansaço pós-treino,
+migrando treinos antigos simples sem perder data, tipo, duração,
+esforço nem observações), treino guiado pelo chat, menus por
+frequência, microinterações prioritárias e regras de
+reconciliação. Se eu estiver na v1.0 ou v1.1, aplique também o
+Design System exato e o padrão aprovado das seções 1 e 1.1, a
+assinatura discreta só em Perfil, fim do quiz e Mais, e o convite
+ao Plus sem bloquear nenhuma função.
 
-Atualize o campo de versão para v1.3 (grátis) (16/12/2026), confira
+Atualize o campo de versão para v1.4 (grátis) (19/12/2026), confira
 o checklist visual de aceitação e me devolva resumo curto com a
 contagem antes/depois, o que mudou e prints mobile de Hoje,
 Treinos, Jejum e Mais. Item do checklist que não passar, mostre sem
@@ -494,14 +561,14 @@ esconder.
 ### Prompt curto de atualização
 
 ```text
-Atualize meu Paleolítico para a v1.3 a partir de
+Atualize meu Paleolítico para a v1.4 a partir de
 https://github.com/JuniorAlok/paleolitico-free , seguindo o prompt
 de atualização do PROMPT-INSTALACAO.md. Preserve todos os meus
-dados, conte os registros antes/depois, aplique Treinos visível
-(card em Hoje, primeira entrada em Mais, histórico por data com
-exercícios/cargas/reps), menus por frequência, microinterações e
-regras de reconciliação da v1.3. Atualize a versão visível para
-v1.3 (grátis) e me mostre prints de Hoje, Treinos, Jejum e Mais.
+dados, conte os registros antes/depois, aplique o saldo calórico
+(cartão em Hoje, gráfico 7/14/30 dias, déficit como meta, selo por
+dia, dia parcial fora do acumulado) e a foto de refeição sempre
+anexada ao registro. Atualize a versão visível para v1.4 (grátis)
+e me mostre prints de Hoje, Treinos, Jejum e Mais.
 ```
 
 ### Prompt de reparo

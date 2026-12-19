@@ -1,5 +1,32 @@
 # Paleolítico — Changelog
 
+## v1.4 (grátis) — 19/12/2026
+
+Saldo calórico e fechamento do dia, sem bloquear nenhuma função e sem
+apagar dados de quem já instalou:
+
+- **Saldo calórico:** cartão na tela Hoje com saldo acumulado, sequência
+  de dias em déficit, média por dia e gráfico divergente de 7/14/30 dias
+  com linha de acumulado. Cada dia fechado mostra déficit ou superávit
+  com valor assinado e intensidade, ao lado do jejum, em Refeições,
+  Histórico diário e Galeria.
+- **Déficit é meta:** dia fechado em déficit conta como meta batida, igual
+  às 16h de jejum — vale 30 XP, 5 pontos do Paleo Score e conquistas
+  próprias. Déficit é "saldo comigo mesmo", não punição.
+- **Dia fechado x parcial:** só entra no acumulado o dia com a última
+  refeição marcada. Dia parcial fica sinalizado e fora do saldo até ser
+  fechado; fechar o dia marca a última refeição registrada.
+- **Gasto transparente:** TMB basal separada do gasto estimado do dia
+  (base calórica editável + gasto dos treinos registrados), tudo
+  rotulado como estimado e corrigível nas configurações.
+- **Foto da refeição sempre anexada:** toda foto de refeição enviada no
+  chat fica anexada ao registro daquela refeição e aparece na galeria —
+  uma refeição pode ter várias fotos, sem duplicar ao reenviar.
+- **Atualização com conferência:** prompt delta v1.3 → v1.4 e caminho
+  v1.0/v1.1/v1.2 → v1.4, com contagem de registros antes/depois e prints
+  de Hoje, Treinos, Jejum e Mais. Instalação nova nasce vazia, sem
+  nenhum dado de outra pessoa.
+
 ## v1.3 (grátis) — 16/12/2026
 
 Otimização da base grátis, sem bloquear nenhuma função e sem apagar
