@@ -1,5 +1,25 @@
 # Paleolítico — Changelog
 
+## v1.5 (grátis) — 19/12/2026
+
+Trava de fidelidade e paridade funcional. A v1.4 permitiu instalações
+divergentes do painel original (tema/accent errados, telas resumidas,
+saldo pedindo base calórica). A v1.5 corrige a especificação:
+
+- **Tema adaptativo travado:** claro/escuro pelo sistema, tokens exatos
+  por modo (claro accent `#C2410C`, escuro fundo preto accent âmbar
+  `#FF9F0A`); brasa só no herói de jejum e nos anéis.
+- **Ordem tela a tela:** os 13 blocos da Hoje, Jejum, Evolução, Galeria e
+  Treinos na ordem exata do original; Mais como folha modal na ordem
+  Treinos, Perfil, Rituais, Biblioteca, TACO, Compras, Planos; tab bar
+  Hoje/Jejum/Evolução/Galeria/Mais; Score flutuante "NN/100 | XP".
+- **Base calórica nasce calculada** do quiz (TMB × 1,2), editável; o
+  cartão Saldo nunca abre pedindo base em campos vazios.
+- **Inventário de paridade funcional:** todas as funções do original
+  operantes, não só desenhadas, com checklist de aceite visual print a
+  print nos dois modos antes da entrega.
+- Atualização preserva dados, com contagem antes/depois.
+
 ## v1.4 (grátis) — 19/12/2026
 
 Saldo calórico e fechamento do dia, sem bloquear nenhuma função e sem

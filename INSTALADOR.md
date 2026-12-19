@@ -1,4 +1,4 @@
-# Paleolítico — Instalador v1.4
+# Paleolítico — Instalador v1.5
 
 *19/12/2026 · Documento de instalação para um Muse novo*
 
@@ -10,7 +10,7 @@
 > chat, menus por frequência, microinterações prioritárias, regras de
 > reconciliação e versão instalada visível em Mais/Perfil. Quem
 > instalou a v1.0, a v1.1, a v1.2 ou a v1.3 não precisa reinstalar:
-> use o **prompt de atualização para a v1.4** no fim deste documento,
+> use o **prompt de atualização para a v1.5** no fim deste documento,
 > que preserva todos os dados, conta os registros antes/depois e pede
 > prints de Hoje, Treinos, Jejum e Mais.
 
@@ -49,7 +49,7 @@ Anexe este documento em um chat novo do seu Muse e cole o prompt abaixo. É um c
 
 ```text
 Instale o Paleolítico neste Muse, do zero, seguindo integralmente o
-documento que anexei ("Paleolítico — Instalador v1.4").
+documento que anexei ("Paleolítico — Instalador v1.5").
 
 Leia o documento inteiro antes de começar. Depois crie o espaço/app
 interativo "Paleolítico - Alimentação Paleolítica", com banco de dados
@@ -83,7 +83,7 @@ Regras inegociáveis da instalação:
   fechado e dia parcial sinalizado fora do acumulado. Foto de refeição
   enviada no chat fica sempre anexada ao registro da refeição.
 - Registre a versão instalada, visível em Mais e em Perfil:
-  v1.4 (grátis) (19/12/2026).
+  v1.5 (grátis) (19/12/2026).
 - Inclua a assinatura discreta do criador exatamente como o documento manda (Perfil, fim do quiz e tela Mais) e as chamadas do Paleolítico Plus como convite, sem bloquear nenhuma função.
 - Aplique o padrão aprovado da seção 1.1: pouca informação ao mesmo tempo, detalhe atrás de "ver mais"/toque no mobile, Paleo Score flutuante fixo no canto superior direito e nada saindo dos limites da tela.
 - Se algo da especificação não puder ser feito neste Muse, diga
@@ -109,14 +109,14 @@ Esta seção é obrigatória e fechada. Os tokens abaixo são a base de design a
 
 - Somente **lucide-react**, em traço fino (stroke 1.75–2), tamanho **22–24 px** na navegação.
 - Tab bar: Hoje = `House`, Jejum = `Flame`, Evolução = `ChartNoAxesCombined` (ou `TrendingUp`), Galeria = `Images`, Mais = `Ellipsis`.
-- Ícone ativo em brasa `#E85D2A`; inativo em cinza secundário.
+- Ícone ativo no accent do modo (`#C2410C` claro / `#FF9F0A` escuro); inativo em cinza secundário.
 - **Proibido emoji como ícone** de navegação ou de interface — nada de casa, fogo, gráfico ou quadro em emoji colorido. Emoji só pode aparecer, se aparecer, dentro de texto escrito pela pessoa.
 
 **Paleta**
 
-- **Escura:** fundo `#0B0B0C`; superfície agrupada `#1C1C1E`; superfície elevada `#242426`; texto `#F5F5F7`; texto secundário `#98989F`; borda `rgba(255,255,255,0.08)`; brasa `#E85D2A`; brasa suave `#FF8A5C`; sucesso `#30D158`; água `#0A84FF`.
-- **Clara:** fundo agrupado `#F2F2F7`; superfície `#FFFFFF`; texto `#1C1C1E`; texto secundário `#6E6E73`; mesma brasa `#E85D2A` e brasa suave `#FF8A5C`.
-- Respeitar o tema claro/escuro do aparelho, com os dois temas completos e conferidos.
+- **Escura:** fundo `#000000`; cartões `#1C1C1E`; surface-alt `#2C2C2E`; texto `#F5F5F7`; secundário `#98989F`; accent âmbar `#FF9F0A`; sucesso `#30D158`; água `#0A84FF`.
+- **Clara:** fundo agrupado `#F2F2F7`; superfície `#FFFFFF`; texto `#1C1C1E`; texto secundário `#6E6E73`; accent `#C2410C`, accent-strong `#9A3412`, accent-soft `#FDF0E6`. **Escura:** fundo `#000000`; cartões `#1C1C1E`; accent âmbar `#FF9F0A`. Tokens completos e ordem tela a tela em `design/DESIGN.md`, que é a trava de fidelidade da v1.5 e prevalece sobre qualquer resumo desta seção.
+- **Tema adaptativo obrigatório:** seguir `prefers-color-scheme` do aparelho, sem alternador próprio e sem fixar claro nem escuro. Tokens exatos por modo em `design/DESIGN.md` (claro: fundo `#F2F2F7`, accent `#C2410C`; escuro: fundo `#000000`, accent âmbar `#FF9F0A`). A brasa `#E85D2A` é só do herói de jejum e dos anéis, nunca accent geral.
 - Nada de arco-íris de cores, roxo, marrom lamacento, laranja saturado fora da brasa definida ou gradiente genérico de IA. A identidade ancestral entra como acento pontual de brasa e pedra, nunca como fantasia nem como fundo de tudo.
 
 **Anéis do dia (estilo Apple Fitness, finos)**
@@ -216,8 +216,7 @@ Nenhuma trava de função, paywall ou contagem regressiva. Nenhuma promessa de r
   Gasto do dia = base calórica editável (dia leve, sem treino) + gasto
   estimado dos treinos registrados naquele dia. Base, TMB e gasto são
   estimativas rotuladas e corrigíveis nas configurações; a pessoa ajusta
-  a base à realidade dela. Sem base informada/confirmada, o cartão mostra
-  o que falta em vez de inventar número.
+  a base à realidade dela. A base **nasce calculada** ao aplicar as metas do quiz: TMB estimada (Mifflin-St Jeor dos dados informados) × 1,2, gravada nas configurações e editável em "Suas referências". O cartão Saldo nunca abre pedindo base/TMB em campos vazios; sem dados do quiz, mostra estado vazio curto convidando a completar o perfil.
 - **Cartão "Saldo calórico" na tela Hoje**, abaixo dos anéis: saldo
   acumulado dos dias fechados, sequência atual de dias em déficit, média
   por dia fechado e gráfico divergente de **7/14/30 dias** com linha de
@@ -238,6 +237,22 @@ Nenhuma trava de função, paywall ou contagem regressiva. Nenhuma promessa de r
 - **Foto da refeição sempre anexada:** toda foto de refeição enviada no
   chat é anexada ao registro daquela refeição e aparece na galeria; uma
   refeição pode ter várias fotos e reenviar a mesma foto não duplica.
+
+
+### 1.5 Trava de fidelidade e paridade funcional (v1.5)
+
+A v1.4 permitiu instalações divergentes (tema e accent errados, telas
+resumidas, saldo pedindo base). A v1.5 trava: `design/DESIGN.md` é a
+referência tela a tela do painel original — tokens exatos dos dois modos,
+cabeçalho comum, Score flutuante "NN/100 | XP", tab bar
+Hoje/Jejum/Evolução/Galeria/Mais, **Mais como folha modal** na ordem
+Treinos, Perfil, Rituais, Biblioteca, TACO, Compras, Planos, os **13
+blocos da Hoje na ordem exata**, Jejum/Evolução/Galeria/Treinos na ordem
+descrita e o **inventário de paridade funcional** completo. Reproduzir,
+não interpretar nem resumir: função desenhada sem comportamento operante
+não conta como entregue. Antes de entregar, checklist de aceite visual
+print a print (Hoje, Jejum, Evolução, Galeria, Mais aberta, Treinos, nos
+dois modos) — divergiu, corrige e captura de novo.
 
 ### 2. Banco de dados (nasce vazio)
 
@@ -363,7 +378,7 @@ ajustou.
 **Mais**
 - Menu nesta ordem por frequência: **Treinos**, Rituais, Biblioteca,
   Alimentos (TACO), Compras, Planos, Perfil, Paleolítico Plus.
-- **Versão instalada visível** no fim da tela (ex.: "v1.4 (grátis)"),
+- **Versão instalada visível** no fim da tela (ex.: "v1.5 (grátis)"),
   assinatura discreta do criador e convite ao Plus como item de menu,
   sem bloquear nenhuma função.
 
@@ -461,7 +476,7 @@ O Muse receptor confere antes de entregar; a pessoa pode conferir depois:
 - [ ] Água registrada em ml soma no anel do dia; compras marcam/desmarcam/duplicam; rituais concluem e o dia pode fechar em "Domínio Completo".
 - [ ] Regras de operação salvas na memória (horário informado prevalece; sem hora, vale a hora do envio; confirmação de porções antes de registrar).
 - [ ] Saldo calórico: cartão em Hoje com acumulado e gráfico 7/14/30 dias; dia fechado em déficit pontua como meta (30 XP, 5 pontos do score); dia parcial sinalizado e fora do acumulado; selo de déficit/superávit com intensidade em Refeições, Histórico e Galeria; TMB e gasto estimado separados e rotulados.
-- [ ] Versão instalada registrada e **visível em Mais e em Perfil**: **v1.4 (grátis) (19/12/2026)**.
+- [ ] Versão instalada registrada e **visível em Mais e em Perfil**: **v1.5 (grátis) (19/12/2026)**.
 - [ ] Assinatura discreta presente só em Perfil, fim do quiz e Mais; convite ao Plus sem bloquear função.
 
 ### Checklist visual de aceitação (obrigatório antes de entregar)
@@ -481,10 +496,10 @@ Conferir **capturas mobile de Hoje, Treinos, Jejum e Mais** contra os tokens da 
 
 ## Atualizações e versão
 
-- **Versão instalada:** v1.4 (grátis) (19/12/2026). O sistema guarda esse
+- **Versão instalada:** v1.5 (grátis) (19/12/2026). O sistema guarda esse
   campo e o mostra **visível em Mais e em Perfil**.
-- Quem instalou a **v1.3** atualiza com o **prompt delta v1.3 → v1.4**
-  abaixo. Quem ainda está na **v1.0, v1.1 ou v1.2** usa o mesmo prompt:
+- Quem instalou a **v1.4** atualiza com o **prompt delta v1.4 → v1.5**
+  abaixo. Quem ainda está na **v1.0, v1.1, v1.2 ou v1.3** usa o mesmo prompt:
   ele aplica também Treinos visível, menus por frequência,
   microinterações, regras de reconciliação, o Design System exato, o
   padrão aprovado, a assinatura discreta e o convite ao Plus. Ninguém
@@ -503,15 +518,15 @@ Conferir **capturas mobile de Hoje, Treinos, Jejum e Mais** contra os tokens da 
   lado; se qualquer número diminuir, para e avisa. E entrega **prints
   mobile de Hoje, Treinos, Jejum e Mais** para conferência.
 
-### Prompt delta v1.3 → v1.4 (e v1.0/v1.1/v1.2 → v1.4)
+### Prompt delta v1.4 → v1.5 (e v1.0–v1.3 → v1.5)
 
 Cole no chat do Muse onde o Paleolítico já está instalado, ou use o
 prompt equivalente do `PROMPT-INSTALACAO.md` apontando para o
 repositório público https://github.com/JuniorAlok/paleolitico-free
 
 ```text
-Atualize meu Paleolítico já instalado para a v1.4, seguindo o
-documento que anexei ("Paleolítico — Instalador v1.4") — ou, se eu
+Atualize meu Paleolítico já instalado para a v1.5, seguindo o
+documento que anexei ("Paleolítico — Instalador v1.5") — ou, se eu
 não anexei, lendo o INSTALADOR.md, o CHANGELOG.md e design/DESIGN.md
 do repositório público https://github.com/JuniorAlok/paleolitico-free
 Se não conseguir ler algum deles, pare e me diga qual faltou; não
@@ -523,7 +538,7 @@ jejuns, água, treinos e exercícios, avaliações, rituais, compras e
 perfil/quiz) e me mostre; no fim, conte de novo e mostre lado a
 lado. Se qualquer número diminuir, pare e me avise.
 
-Aplique o delta da v1.4 (seção 1.4 e regras ligadas): saldo
+Aplique primeiro a trava de fidelidade da v1.5 (seção 1.5 e design/DESIGN.md): tema adaptativo com tokens exatos dos dois modos, ordem tela a tela, Mais como folha modal, inventário de paridade funcional completo operante e base calórica calculada do quiz (TMB × 1,2) sem o cartão Saldo pedir base. Depois aplique o delta da v1.4 (seção 1.4 e regras ligadas): saldo
 calórico com cartão em Hoje (saldo acumulado, sequência, média por
 dia fechado, gráfico divergente 7/14/30 dias com linha de
 acumulado), déficit de dia fechado como meta batida (30 XP e 5
@@ -551,23 +566,22 @@ Design System exato e o padrão aprovado das seções 1 e 1.1, a
 assinatura discreta só em Perfil, fim do quiz e Mais, e o convite
 ao Plus sem bloquear nenhuma função.
 
-Atualize o campo de versão para v1.4 (grátis) (19/12/2026), confira
+Atualize o campo de versão para v1.5 (grátis) (19/12/2026), confira
 o checklist visual de aceitação e me devolva resumo curto com a
-contagem antes/depois, o que mudou e prints mobile de Hoje,
-Treinos, Jejum e Mais. Item do checklist que não passar, mostre sem
+contagem antes/depois, o que mudou e prints mobile de Hoje, Jejum, Evolução, Galeria, Mais aberta e Treinos, nos dois modos. Item do checklist que não passar, mostre sem
 esconder.
 ```
 
 ### Prompt curto de atualização
 
 ```text
-Atualize meu Paleolítico para a v1.4 a partir de
+Atualize meu Paleolítico para a v1.5 a partir de
 https://github.com/JuniorAlok/paleolitico-free , seguindo o prompt
 de atualização do PROMPT-INSTALACAO.md. Preserve todos os meus
 dados, conte os registros antes/depois, aplique o saldo calórico
 (cartão em Hoje, gráfico 7/14/30 dias, déficit como meta, selo por
 dia, dia parcial fora do acumulado) e a foto de refeição sempre
-anexada ao registro. Atualize a versão visível para v1.4 (grátis)
+anexada ao registro. Atualize a versão visível para v1.5 (grátis)
 e me mostre prints de Hoje, Treinos, Jejum e Mais.
 ```
 

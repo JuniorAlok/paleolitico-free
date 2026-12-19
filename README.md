@@ -1,4 +1,4 @@
-# Paleolítico — v1.4 (grátis)
+# Paleolítico — v1.5 (grátis)
 
 Sistema pessoal de alimentação paleolítica, jejum, hidratação, treino,
 rituais e evolução corporal dentro do seu Muse. Você manda a foto da
@@ -17,8 +17,8 @@ vazio: nenhum dado de outra pessoa é copiado.
 4. Responda o quiz de inicialização (tudo pulável) e faça o primeiro
    registro mandando a foto da próxima refeição no chat.
 
-Já instalou a v1.0, a v1.1, a v1.2 ou a v1.3? Use o prompt de atualização
-para a v1.4 do `PROMPT-INSTALACAO.md`: ele preserva todos os seus
+Já instalou a v1.0–v1.4? Use o prompt de atualização
+para a v1.5 do `PROMPT-INSTALACAO.md`: ele preserva todos os seus
 dados, conta os registros antes/depois e pede prints de conferência.
 
 ## O que você recebe
