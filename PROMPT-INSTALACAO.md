@@ -1,4 +1,4 @@
-# Paleolítico — Prompt de instalação v1.5.1 (grátis)
+# Paleolítico — Prompt de instalação v1.5.2 (grátis)
 
 Você **não precisa de conta no GitHub**. O repositório é público:
 https://github.com/JuniorAlok/paleolitico-free
@@ -19,7 +19,7 @@ Leia integralmente, antes de começar, estes arquivos do repositório:
 Se não conseguir ler algum deles, pare e me diga qual faltou; não
 invente o conteúdo e não use outra fonte.
 
-Depois siga integralmente o INSTALADOR.md v1.5.1, com a trava de fidelidade da seção 1.5 e de design/DESIGN.md (tema adaptativo com tokens exatos dos dois modos, ordem tela a tela, Mais como folha modal, paridade funcional completa operante, base calórica calculada do quiz sem o cartão Saldo pedir base, checklist de aceite visual print a print nos dois modos): crie o espaço/app
+Depois siga integralmente o INSTALADOR.md v1.5.2, com a trava de fidelidade da seção 1.5 e de design/DESIGN.md (tema adaptativo com tokens exatos dos dois modos, ordem tela a tela, Mais como folha modal, paridade funcional completa operante, base calórica calculada do quiz sem o cartão Saldo pedir base, checklist de aceite visual print a print nos dois modos): crie o espaço/app
 "Paleolítico - Alimentação Paleolítica" com banco de dados próprio e
 vazio, todas as telas e regras da especificação, o Design System
 exato e o padrão aprovado aplicados literalmente (ícones lucide sem
@@ -35,9 +35,9 @@ déficit/superávit com intensidade em cada dia, dia parcial fora do
 acumulado, TMB separada do gasto estimado e base calórica
 editável), foto de refeição sempre anexada ao registro da refeição,
 assinatura discreta do criador só em Perfil, fim do quiz e tela
-Mais, convite ao Paleolítico Plus sem bloquear nenhuma função,
+Mais, convite ao Paleolítico Plus (R$ 29/mês) sem bloquear nenhuma função, com CTA principal para a página do Plus https://muse.ai/s/paleolitico-plus-pagina-de-oferta-xuu73dbxrp4jxi/OVg8nR2X0EuMul1VG55j1NLMbzXPIMFmgQnMVGZKB_s (WhatsApp só como suporte secundário),
 regras de operação salvas na sua memória e versão registrada e
-visível em Mais/Perfil como v1.5.1 (grátis) (19/12/2026).
+visível em Mais/Perfil como v1.5.2 (grátis) (20/12/2026).
 
 Não invente nenhum dado meu (refeições, jejuns, fotos, peso, medidas,
 treinos ou metas) e não importe dados de terceiros: o sistema nasce
@@ -63,7 +63,7 @@ jejuns, água, treinos, avaliações, rituais, compras e perfil).
 Atualize meu Paleolítico já instalado para a v1.5.1, a partir do
 repositório público https://github.com/JuniorAlok/paleolitico-free
 
-Leia integralmente, antes de começar, o INSTALADOR.md v1.5.1 (em
+Leia integralmente, antes de começar, o INSTALADOR.md v1.5.2 (em
 especial as seções 1, 1.1, 1.3, 1.4, 2, 3 e 5 e "Atualizações e
 versão"), o CHANGELOG.md e os arquivos design/DESIGN.md e
 design/ASSINATURA.md. Se não conseguir ler algum deles, pare e me
@@ -101,7 +101,7 @@ Design System exato, o padrão aprovado, a assinatura discreta só em
 Perfil, fim do quiz e Mais, e o convite ao Plus sem bloquear
 nenhuma função.
 
-Atualize o campo de versão para v1.5.1 (grátis) (19/12/2026), confira
+Atualize o campo de versão para v1.5.2 (grátis) (20/12/2026), confira
 o checklist visual de aceitação e me devolva resumo curto com a
 contagem antes/depois, o que mudou e prints mobile de Hoje,
 Treinos, Jejum e Mais para eu conferir. Item do checklist que não

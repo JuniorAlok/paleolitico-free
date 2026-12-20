@@ -1,5 +1,13 @@
 # Paleolítico — Changelog
 
+## v1.5.2 (grátis) — 20/12/2026
+
+- **Convite ao Plus aponta para a página de oferta:** nos 3 pontos
+  (fim do quiz, tela Mais e momento de conquista), o CTA principal passa
+  a ser a página do Paleolítico Plus (https://muse.ai/s/paleolitico-plus-pagina-de-oferta-xuu73dbxrp4jxi/OVg8nR2X0EuMul1VG55j1NLMbzXPIMFmgQnMVGZKB_s), com preço R$ 29/mês no
+  README. WhatsApp Business fica como contato secundário/suporte.
+  Nenhuma função grátis bloqueada, nenhuma mudança de painel ou de dados.
+
 ## v1.5.1 (grátis) — 19/12/2026
 
 - **Relógio automático do jejum travado como derivação de tela:** o

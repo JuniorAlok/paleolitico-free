@@ -1,4 +1,4 @@
-# Paleolítico — v1.5.1 (grátis)
+# Paleolítico — v1.5.2 (grátis)
 
 Sistema pessoal de alimentação paleolítica, jejum, hidratação, treino,
 rituais e evolução corporal dentro do seu Muse. Você manda a foto da
@@ -54,8 +54,12 @@ dados, conta os registros antes/depois e pede prints de conferência.
 ## Paleolítico Plus
 
 Atualizações, módulos novos e suporte são o serviço Plus, vendido à
-parte. A versão grátis não tem nenhuma função bloqueada.
-Falar com o criador: https://wa.me/5582981832403
+parte por R$ 29/mês (R$ 29,99 no total do checkout). A versão grátis
+não tem nenhuma função bloqueada.
+
+- Conhecer o Plus: https://muse.ai/s/paleolitico-plus-pagina-de-oferta-xuu73dbxrp4jxi/OVg8nR2X0EuMul1VG55j1NLMbzXPIMFmgQnMVGZKB_s
+- Assinar o Plus mensal: https://pay.kirvano.com/ee166f01-1658-4d74-bfdb-6e31cb878423
+- Suporte (WhatsApp Business): https://wa.me/5582981832403
 
 ## Aviso
 

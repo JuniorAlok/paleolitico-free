@@ -1,4 +1,4 @@
-# Paleolítico — Instalador v1.5.1
+# Paleolítico — Instalador v1.5.2
 
 *19/12/2026 · Documento de instalação para um Muse novo*
 
@@ -83,7 +83,7 @@ Regras inegociáveis da instalação:
   fechado e dia parcial sinalizado fora do acumulado. Foto de refeição
   enviada no chat fica sempre anexada ao registro da refeição.
 - Registre a versão instalada, visível em Mais e em Perfil:
-  v1.5.1 (grátis) (19/12/2026).
+  v1.5.2 (grátis) (20/12/2026).
 - Inclua a assinatura discreta do criador exatamente como o documento manda (Perfil, fim do quiz e tela Mais) e as chamadas do Paleolítico Plus como convite, sem bloquear nenhuma função.
 - Aplique o padrão aprovado da seção 1.1: pouca informação ao mesmo tempo, detalhe atrás de "ver mais"/toque no mobile, Paleo Score flutuante fixo no canto superior direito e nada saindo dos limites da tela.
 - Se algo da especificação não puder ser feito neste Muse, diga
@@ -181,11 +181,13 @@ Segue lá: @junior.paleo
 - Falar comigo (WhatsApp Business): https://wa.me/5582981832403
 - Bloco pequeno, no fim da tela, texto secundário (13 px), botões secundários; nunca competir com a ação principal, sem pop-up e sem pedir avaliação. No fim do quiz, aparece depois do veredito/metas, sem bloquear o botão de começar.
 
-Convite ao **Paleolítico Plus** (atualizações, módulos novos e suporte), sempre como convite e **sem bloquear nenhuma função** da versão grátis, no máximo nestes 3 pontos:
+Convite ao **Paleolítico Plus** (R$ 29/mês; atualizações, módulos novos e suporte), sempre como convite e **sem bloquear nenhuma função** da versão grátis, no máximo nestes 3 pontos. CTA principal: a página do Plus — https://muse.ai/s/paleolitico-plus-pagina-de-oferta-xuu73dbxrp4jxi/OVg8nR2X0EuMul1VG55j1NLMbzXPIMFmgQnMVGZKB_s
 
-- Fim do quiz, abaixo da assinatura: "Quer atualizações, módulos novos e suporte? Conheça o Paleolítico Plus." com botão para https://wa.me/5582981832403?text=Quero%20conhecer%20o%20Paleol%C3%ADtico%20Plus
-- Tela Mais: item de menu "Paleolítico Plus" levando ao mesmo link.
-- Momento de conquista (primeira patente ou 7 dias de registros): uma linha discreta no cartão da conquista, uma vez só.
+- Fim do quiz, abaixo da assinatura: "Quer atualizações, módulos novos e suporte? Conheça o Paleolítico Plus." com botão para a página do Plus acima.
+- Tela Mais: item de menu "Paleolítico Plus" levando à página do Plus acima.
+- Momento de conquista (primeira patente ou 7 dias de registros): uma linha discreta no cartão da conquista, uma vez só, levando à página do Plus acima.
+
+WhatsApp Business (https://wa.me/5582981832403) fica como contato secundário/suporte, não como destino do convite ao Plus.
 
 Nenhuma trava de função, paywall ou contagem regressiva. Nenhuma promessa de resultado de saúde.
 
@@ -378,7 +380,7 @@ ajustou.
 **Mais**
 - Menu nesta ordem por frequência: **Treinos**, Rituais, Biblioteca,
   Alimentos (TACO), Compras, Planos, Perfil, Paleolítico Plus.
-- **Versão instalada visível** no fim da tela (ex.: "v1.5.1 (grátis)"),
+- **Versão instalada visível** no fim da tela (ex.: "v1.5.2 (grátis)"),
   assinatura discreta do criador e convite ao Plus como item de menu,
   sem bloquear nenhuma função.
 
@@ -476,7 +478,7 @@ O Muse receptor confere antes de entregar; a pessoa pode conferir depois:
 - [ ] Água registrada em ml soma no anel do dia; compras marcam/desmarcam/duplicam; rituais concluem e o dia pode fechar em "Domínio Completo".
 - [ ] Regras de operação salvas na memória (horário informado prevalece; sem hora, vale a hora do envio; confirmação de porções antes de registrar).
 - [ ] Saldo calórico: cartão em Hoje com acumulado e gráfico 7/14/30 dias; dia fechado em déficit pontua como meta (30 XP, 5 pontos do score); dia parcial sinalizado e fora do acumulado; selo de déficit/superávit com intensidade em Refeições, Histórico e Galeria; TMB e gasto estimado separados e rotulados.
-- [ ] Versão instalada registrada e **visível em Mais e em Perfil**: **v1.5.1 (grátis) (19/12/2026)**.
+- [ ] Versão instalada registrada e **visível em Mais e em Perfil**: **v1.5.2 (grátis) (20/12/2026)**.
 - [ ] Assinatura discreta presente só em Perfil, fim do quiz e Mais; convite ao Plus sem bloquear função.
 
 ### Checklist visual de aceitação (obrigatório antes de entregar)
@@ -496,7 +498,7 @@ Conferir **capturas mobile de Hoje, Treinos, Jejum e Mais** contra os tokens da 
 
 ## Atualizações e versão
 
-- **Versão instalada:** v1.5.1 (grátis) (19/12/2026). O sistema guarda esse
+- **Versão instalada:** v1.5.2 (grátis) (20/12/2026). O sistema guarda esse
   campo e o mostra **visível em Mais e em Perfil**.
 - Quem instalou a **v1.4** atualiza com o **prompt delta v1.4 → v1.5**
   abaixo. Quem ainda está na **v1.0, v1.1, v1.2 ou v1.3** usa o mesmo prompt:
@@ -566,7 +568,7 @@ Design System exato e o padrão aprovado das seções 1 e 1.1, a
 assinatura discreta só em Perfil, fim do quiz e Mais, e o convite
 ao Plus sem bloquear nenhuma função.
 
-Atualize o campo de versão para v1.5.1 (grátis) (19/12/2026), confira
+Atualize o campo de versão para v1.5.2 (grátis) (20/12/2026), confira
 o checklist visual de aceitação e me devolva resumo curto com a
 contagem antes/depois, o que mudou e prints mobile de Hoje, Jejum, Evolução, Galeria, Mais aberta e Treinos, nos dois modos. Item do checklist que não passar, mostre sem
 esconder.

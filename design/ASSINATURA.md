@@ -14,7 +14,8 @@ Segue lá: @junior.paleo
 ## Links
 
 - Instagram: https://instagram.com/junior.paleo
-- Falar comigo (WhatsApp Business): https://wa.me/5582981832403
+- Falar comigo (WhatsApp Business, suporte secundário): https://wa.me/5582981832403
+- Paleolítico Plus (R$ 29/mês), CTA principal do convite ao Plus: https://muse.ai/s/paleolitico-plus-pagina-de-oferta-xuu73dbxrp4jxi/OVg8nR2X0EuMul1VG55j1NLMbzXPIMFmgQnMVGZKB_s
 
 ## Regras de aplicação
 
